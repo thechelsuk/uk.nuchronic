@@ -7586,7 +7586,57 @@ posts:
       updated_at: '2026-11-28T10:05:16+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2026-11-28T10:05:17+00:00'
+      verified_targets:
+      - ap
+      - bsky
+      verified_at: '2026-11-29T16:09:20+00:00'
+  closes-11-59pm-et-last-chance-c2fcf94676:
+    source_url: https://nuchronic.uk/item/closes-11-59pm-et-last-chance-c2fcf94676/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-11-29T16:09:17+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-11-29T16:09:17+00:00'
+      verified_targets:
+      - ap
+  how-i-got-that-story-redux-82d6871cd8:
+    source_url: https://nuchronic.uk/item/how-i-got-that-story-redux-82d6871cd8/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-11-29T16:09:18+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-11-29T16:09:18+00:00'
+      verified_targets:
+      - ap
+  s4c-very-severe-me-cfs-8c43ebaf65:
+    source_url: https://nuchronic.uk/item/s4c-very-severe-me-cfs-8c43ebaf65/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-11-29T16:09:19+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-11-29T16:09:19+00:00'
+      verified_targets:
+      - ap
+  the-fight-around-scarce-accommodations-1e6f048124:
+    source_url: https://nuchronic.uk/item/the-fight-around-scarce-accommodations-1e6f048124/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-11-29T16:09:20+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-11-29T16:09:20+00:00'
       verified_targets:
       - ap
