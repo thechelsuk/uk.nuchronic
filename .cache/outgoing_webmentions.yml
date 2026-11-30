@@ -5657,7 +5657,7 @@ posts:
       https://blog.avas.space/what-i-read-47-2026/:
         target_url: https://blog.avas.space/what-i-read-47-2026/
         resolved_url: https://blog.avas.space/what-i-read-47-2026/
-        updated_at: '2026-11-29T16:09:26+00:00'
+        updated_at: '2026-11-30T15:12:24+00:00'
         source_format_version: 2
         status: skipped
         reason: no-endpoint
@@ -5667,7 +5667,7 @@ posts:
       https://virology.ws/2026/11/24/trial-by-error-is-rehabilitation-a-misnomer-in-me-cfs-and-long-covid-care/:
         target_url: https://virology.ws/2026/11/24/trial-by-error-is-rehabilitation-a-misnomer-in-me-cfs-and-long-covid-care/
         resolved_url: https://virology.ws/2026/11/24/trial-by-error-is-rehabilitation-a-misnomer-in-me-cfs-and-long-covid-care/
-        updated_at: '2026-11-29T16:09:25+00:00'
+        updated_at: '2026-11-30T15:12:19+00:00'
         source_format_version: 2
         status: skipped
         reason: no-endpoint
@@ -5677,7 +5677,7 @@ posts:
       https://www.throughthefibrofog.com/high-fiber-smoothie-recipes/:
         target_url: https://www.throughthefibrofog.com/high-fiber-smoothie-recipes/
         resolved_url: https://www.throughthefibrofog.com/high-fiber-smoothie-recipes/
-        updated_at: '2026-11-29T16:09:26+00:00'
+        updated_at: '2026-11-30T15:12:24+00:00'
         source_format_version: 2
         status: skipped
         reason: no-endpoint
@@ -5687,7 +5687,7 @@ posts:
       https://trialbyerror.org/2026/11/23/is-rehabilitation-a-misnomer-in-me-cfs-and-long-covid-care/:
         target_url: https://trialbyerror.org/2026/11/23/is-rehabilitation-a-misnomer-in-me-cfs-and-long-covid-care/
         resolved_url: https://trialbyerror.org/2026/11/23/is-rehabilitation-a-misnomer-in-me-cfs-and-long-covid-care/
-        updated_at: '2026-11-29T16:09:26+00:00'
+        updated_at: '2026-11-30T15:12:23+00:00'
         source_format_version: 2
         status: skipped
         reason: no-endpoint
@@ -5697,7 +5697,7 @@ posts:
       ? https://thesicktimes.org/2026/11/24/mouse-models-could-be-the-next-step-toward-understanding-long-covid-heres-how-scientists-are-developing-them/
       : target_url: https://thesicktimes.org/2026/11/24/mouse-models-could-be-the-next-step-toward-understanding-long-covid-heres-how-scientists-are-developing-them/
         resolved_url: https://thesicktimes.org/2026/11/24/mouse-models-could-be-the-next-step-toward-understanding-long-covid-heres-how-scientists-are-developing-them/
-        updated_at: '2026-11-29T16:09:26+00:00'
+        updated_at: '2026-11-30T15:12:23+00:00'
         source_format_version: 2
         status: skipped
         reason: no-endpoint
@@ -5707,7 +5707,7 @@ posts:
       ? https://meassociation.org.uk/2026/11/raising-awareness-through-theatre-two-trustees-watch-a-powerful-play-set-for-national-tour/
       : target_url: https://meassociation.org.uk/2026/11/raising-awareness-through-theatre-two-trustees-watch-a-powerful-play-set-for-national-tour/
         resolved_url: https://meassociation.org.uk/2026/11/raising-awareness-through-theatre-two-trustees-watch-a-powerful-play-set-for-national-tour/
-        updated_at: '2026-11-29T16:09:25+00:00'
+        updated_at: '2026-11-30T15:12:22+00:00'
         source_format_version: 2
         status: skipped
         reason: no-endpoint
@@ -5727,7 +5727,7 @@ posts:
       https://meassociation.org.uk/2026/11/the-timms-reviews-final-report-has-been-published/:
         target_url: https://meassociation.org.uk/2026/11/the-timms-reviews-final-report-has-been-published/
         resolved_url: https://meassociation.org.uk/2026/11/the-timms-reviews-final-report-has-been-published/
-        updated_at: '2026-11-29T16:09:23+00:00'
+        updated_at: '2026-11-30T15:12:16+00:00'
         source_format_version: 2
         status: skipped
         reason: no-endpoint
@@ -5737,7 +5737,7 @@ posts:
       https://www.healthrising.org/blog/2026/11/25/melissa-venous-compression-me-cfs/:
         target_url: https://www.healthrising.org/blog/2026/11/25/melissa-venous-compression-me-cfs/
         resolved_url: https://www.healthrising.org/blog/2026/11/25/melissa-venous-compression-me-cfs/
-        updated_at: '2026-11-29T16:09:24+00:00'
+        updated_at: '2026-11-30T15:12:18+00:00'
         source_format_version: 2
         status: skipped
         reason: no-endpoint
@@ -5746,18 +5746,18 @@ posts:
     targets:
       https://www.youtube.com/watch?v=OGSwBeasfbE:
         target_url: https://www.youtube.com/watch?v=OGSwBeasfbE
-        resolved_url: https://www.google.com/sorry/index?continue=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DOGSwBeasfbE&q=EgQDKp2lGLKcsdgGIjAWOD-m0rLn9GdRz9jC6meyAR1HlyXIeL8Wg5WtVRf9DTr6HbWZu1cH5ckK2rBqYE8yAnJSWgFDYPb98cHxh4epRg
-        updated_at: '2026-11-29T16:09:22+00:00'
+        resolved_url: https://www.youtube.com/watch?v=OGSwBeasfbE
+        updated_at: '2026-11-30T15:12:13+00:00'
         source_format_version: 2
         status: skipped
-        reason: discovery-http-429
+        reason: no-endpoint
   the-me-association-chairmans-statement-2026-2cd88a2b04:
     source_url: https://nuchronic.uk/item/the-me-association-chairmans-statement-2026-2cd88a2b04/
     targets:
       https://meassociation.org.uk/2026/11/the-me-association-chairmans-statement-2026/:
         target_url: https://meassociation.org.uk/2026/11/the-me-association-chairmans-statement-2026/
         resolved_url: https://meassociation.org.uk/2026/11/the-me-association-chairmans-statement-2026/
-        updated_at: '2026-11-29T16:09:22+00:00'
+        updated_at: '2026-11-30T15:12:13+00:00'
         source_format_version: 2
         status: skipped
         reason: no-endpoint
@@ -5766,58 +5766,88 @@ posts:
     targets:
       https://www.youtube.com/watch?v=QlUMsEkXdCQ:
         target_url: https://www.youtube.com/watch?v=QlUMsEkXdCQ
-        resolved_url: https://www.google.com/sorry/index?continue=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DQlUMsEkXdCQ&q=EgQDKp2lGLGcsdgGIjABsieMVupXMjT21Nsxcn7DXLnttA79YwfbGYwILSVfbKBeXjd7U2sFMnnTyxSHw4cyAnJSWgFDYPa_uN7KqY7-Qg
-        updated_at: '2026-11-29T16:09:21+00:00'
+        resolved_url: https://www.youtube.com/watch?v=QlUMsEkXdCQ
+        updated_at: '2026-11-30T15:12:11+00:00'
         source_format_version: 2
         status: skipped
-        reason: discovery-http-429
+        reason: no-endpoint
   bbc-radio-wales-very-severe-me-cfs-f3e1188c91:
     source_url: https://nuchronic.uk/item/bbc-radio-wales-very-severe-me-cfs-f3e1188c91/
     targets:
       https://www.youtube.com/watch?v=N7-kZCBU1do:
         target_url: https://www.youtube.com/watch?v=N7-kZCBU1do
-        resolved_url: https://www.google.com/sorry/index?continue=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DN7-kZCBU1do&q=EgQDKp2lGLCcsdgGIjCe6v5NnLop1IykvZSxQS49vzrzuhZpz8G969Dnnu7LOwAg6eCnPuOQrly1OykNBYsyAnJSWgFDYMTTxqDig6bV_QE
-        updated_at: '2026-11-29T16:09:21+00:00'
+        resolved_url: https://www.youtube.com/watch?v=N7-kZCBU1do
+        updated_at: '2026-11-30T15:12:11+00:00'
         source_format_version: 2
         status: skipped
-        reason: discovery-http-429
+        reason: no-endpoint
   closes-11-59pm-et-last-chance-c2fcf94676:
     source_url: https://nuchronic.uk/item/closes-11-59pm-et-last-chance-c2fcf94676/
     targets:
       https://corinnesegura.substack.com/p/closes-1159pm-et-last-chance:
         target_url: https://corinnesegura.substack.com/p/closes-1159pm-et-last-chance
         resolved_url: https://corinnesegura.substack.com/p/closes-1159pm-et-last-chance
-        updated_at: '2026-11-29T16:09:17+00:00'
+        updated_at: '2026-11-30T15:12:12+00:00'
         source_format_version: 2
         status: skipped
-        reason: no-endpoint
+        reason: discovery-http-403
   how-i-got-that-story-redux-82d6871cd8:
     source_url: https://nuchronic.uk/item/how-i-got-that-story-redux-82d6871cd8/
     targets:
       https://hillaryjohnson.substack.com/p/how-i-got-that-story-redux:
         target_url: https://hillaryjohnson.substack.com/p/how-i-got-that-story-redux
         resolved_url: https://hillaryjohnson.substack.com/p/how-i-got-that-story-redux
-        updated_at: '2026-11-29T16:09:18+00:00'
+        updated_at: '2026-11-30T15:12:11+00:00'
         source_format_version: 2
         status: skipped
-        reason: no-endpoint
+        reason: discovery-http-403
   s4c-very-severe-me-cfs-8c43ebaf65:
     source_url: https://nuchronic.uk/item/s4c-very-severe-me-cfs-8c43ebaf65/
     targets:
       https://www.youtube.com/watch?v=8w2uChy8-IU:
         target_url: https://www.youtube.com/watch?v=8w2uChy8-IU
-        resolved_url: https://www.google.com/sorry/index?continue=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D8w2uChy8-IU&q=EgQDKp2lGK-csdgGIjBsxgfEqylhNIu19cMRk0glzUUVVynjpDVUza9DV8uWm4dtRcK9h-36CdPc4QS-usMyAnJSWgFDYPWXtPWRo6zsEg
-        updated_at: '2026-11-29T16:09:19+00:00'
+        resolved_url: https://www.youtube.com/watch?v=8w2uChy8-IU
+        updated_at: '2026-11-30T15:12:11+00:00'
         source_format_version: 2
         status: skipped
-        reason: discovery-http-429
+        reason: no-endpoint
   the-fight-around-scarce-accommodations-1e6f048124:
     source_url: https://nuchronic.uk/item/the-fight-around-scarce-accommodations-1e6f048124/
     targets:
       https://blog.avas.space/the-accommodations-competition/:
         target_url: https://blog.avas.space/the-accommodations-competition/
         resolved_url: https://blog.avas.space/the-accommodations-competition/
-        updated_at: '2026-11-29T16:09:20+00:00'
+        updated_at: '2026-11-30T15:12:10+00:00'
+        source_format_version: 2
+        status: skipped
+        reason: no-endpoint
+  easy-hemp-seed-dressing-7c11863021:
+    source_url: https://nuchronic.uk/item/easy-hemp-seed-dressing-7c11863021/
+    targets:
+      https://www.throughthefibrofog.com/hemp-seed-dressing/:
+        target_url: https://www.throughthefibrofog.com/hemp-seed-dressing/
+        resolved_url: https://www.throughthefibrofog.com/hemp-seed-dressing/
+        updated_at: '2026-11-30T15:12:07+00:00'
+        source_format_version: 2
+        status: skipped
+        reason: no-endpoint
+  physios-for-me-survey-please-share-your-experiences-of-physiotherapy-13cf3544c6:
+    source_url: https://nuchronic.uk/item/physios-for-me-survey-please-share-your-experiences-of-physiotherapy-13cf3544c6/
+    targets:
+      https://meassociation.org.uk/2026/11/physios-for-me-survey-please-share-your-experiences-of-physiotherapy/:
+        target_url: https://meassociation.org.uk/2026/11/physios-for-me-survey-please-share-your-experiences-of-physiotherapy/
+        resolved_url: https://meassociation.org.uk/2026/11/physios-for-me-survey-please-share-your-experiences-of-physiotherapy/
+        updated_at: '2026-11-30T15:12:09+00:00'
+        source_format_version: 2
+        status: skipped
+        reason: no-endpoint
+  rose-bud-thorn-november-2026-e73b90ac30:
+    source_url: https://nuchronic.uk/item/rose-bud-thorn-november-2026-e73b90ac30/
+    targets:
+      https://blog.avas.space/rosebudthorn-nov26/:
+        target_url: https://blog.avas.space/rosebudthorn-nov26/
+        resolved_url: https://blog.avas.space/rosebudthorn-nov26/
+        updated_at: '2026-11-30T15:12:10+00:00'
         source_format_version: 2
         status: skipped
         reason: no-endpoint

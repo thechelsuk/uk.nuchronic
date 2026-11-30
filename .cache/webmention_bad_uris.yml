@@ -1660,70 +1660,6 @@ targets:
     resolved_url: https://thesicktimes.org/2026/11/19/olympic-sprinter-beth-dobbin-on-her-viral-me-research-campaign/
     reason: no-endpoint
     checked_at: '2026-11-28T10:05:25+00:00'
-  https://corinnesegura.substack.com/p/closes-1159pm-et-last-chance:
-    resolved_url: https://corinnesegura.substack.com/p/closes-1159pm-et-last-chance
-    reason: no-endpoint
-    checked_at: '2026-11-29T16:09:17+00:00'
-  https://hillaryjohnson.substack.com/p/how-i-got-that-story-redux:
-    resolved_url: https://hillaryjohnson.substack.com/p/how-i-got-that-story-redux
-    reason: no-endpoint
-    checked_at: '2026-11-29T16:09:18+00:00'
-  https://www.youtube.com/watch?v=8w2uChy8-IU:
-    resolved_url: https://www.google.com/sorry/index?continue=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D8w2uChy8-IU&q=EgQDKp2lGK-csdgGIjBsxgfEqylhNIu19cMRk0glzUUVVynjpDVUza9DV8uWm4dtRcK9h-36CdPc4QS-usMyAnJSWgFDYPWXtPWRo6zsEg
-    reason: discovery-http-429
-    checked_at: '2026-11-29T16:09:19+00:00'
-  https://blog.avas.space/the-accommodations-competition/:
-    resolved_url: https://blog.avas.space/the-accommodations-competition/
-    reason: no-endpoint
-    checked_at: '2026-11-29T16:09:20+00:00'
-  https://www.youtube.com/watch?v=N7-kZCBU1do:
-    resolved_url: https://www.google.com/sorry/index?continue=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DN7-kZCBU1do&q=EgQDKp2lGLCcsdgGIjCe6v5NnLop1IykvZSxQS49vzrzuhZpz8G969Dnnu7LOwAg6eCnPuOQrly1OykNBYsyAnJSWgFDYMTTxqDig6bV_QE
-    reason: discovery-http-429
-    checked_at: '2026-11-29T16:09:21+00:00'
-  https://www.youtube.com/watch?v=QlUMsEkXdCQ:
-    resolved_url: https://www.google.com/sorry/index?continue=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DQlUMsEkXdCQ&q=EgQDKp2lGLGcsdgGIjABsieMVupXMjT21Nsxcn7DXLnttA79YwfbGYwILSVfbKBeXjd7U2sFMnnTyxSHw4cyAnJSWgFDYPa_uN7KqY7-Qg
-    reason: discovery-http-429
-    checked_at: '2026-11-29T16:09:21+00:00'
-  https://meassociation.org.uk/2026/11/the-me-association-chairmans-statement-2026/:
-    resolved_url: https://meassociation.org.uk/2026/11/the-me-association-chairmans-statement-2026/
-    reason: no-endpoint
-    checked_at: '2026-11-29T16:09:22+00:00'
-  https://www.youtube.com/watch?v=OGSwBeasfbE:
-    resolved_url: https://www.google.com/sorry/index?continue=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DOGSwBeasfbE&q=EgQDKp2lGLKcsdgGIjAWOD-m0rLn9GdRz9jC6meyAR1HlyXIeL8Wg5WtVRf9DTr6HbWZu1cH5ckK2rBqYE8yAnJSWgFDYPb98cHxh4epRg
-    reason: discovery-http-429
-    checked_at: '2026-11-29T16:09:22+00:00'
-  https://meassociation.org.uk/2026/11/the-timms-reviews-final-report-has-been-published/:
-    resolved_url: https://meassociation.org.uk/2026/11/the-timms-reviews-final-report-has-been-published/
-    reason: no-endpoint
-    checked_at: '2026-11-29T16:09:23+00:00'
-  https://www.healthrising.org/blog/2026/11/25/melissa-venous-compression-me-cfs/:
-    resolved_url: https://www.healthrising.org/blog/2026/11/25/melissa-venous-compression-me-cfs/
-    reason: no-endpoint
-    checked_at: '2026-11-29T16:09:24+00:00'
-  https://virology.ws/2026/11/24/trial-by-error-is-rehabilitation-a-misnomer-in-me-cfs-and-long-covid-care/:
-    resolved_url: https://virology.ws/2026/11/24/trial-by-error-is-rehabilitation-a-misnomer-in-me-cfs-and-long-covid-care/
-    reason: no-endpoint
-    checked_at: '2026-11-29T16:09:25+00:00'
-  ? https://meassociation.org.uk/2026/11/raising-awareness-through-theatre-two-trustees-watch-a-powerful-play-set-for-national-tour/
-  : resolved_url: https://meassociation.org.uk/2026/11/raising-awareness-through-theatre-two-trustees-watch-a-powerful-play-set-for-national-tour/
-    reason: no-endpoint
-    checked_at: '2026-11-29T16:09:25+00:00'
-  ? https://thesicktimes.org/2026/11/24/mouse-models-could-be-the-next-step-toward-understanding-long-covid-heres-how-scientists-are-developing-them/
-  : resolved_url: https://thesicktimes.org/2026/11/24/mouse-models-could-be-the-next-step-toward-understanding-long-covid-heres-how-scientists-are-developing-them/
-    reason: no-endpoint
-    checked_at: '2026-11-29T16:09:26+00:00'
-  https://trialbyerror.org/2026/11/23/is-rehabilitation-a-misnomer-in-me-cfs-and-long-covid-care/:
-    resolved_url: https://trialbyerror.org/2026/11/23/is-rehabilitation-a-misnomer-in-me-cfs-and-long-covid-care/
-    reason: no-endpoint
-    checked_at: '2026-11-29T16:09:26+00:00'
-  https://www.throughthefibrofog.com/high-fiber-smoothie-recipes/:
-    resolved_url: https://www.throughthefibrofog.com/high-fiber-smoothie-recipes/
-    reason: no-endpoint
-    checked_at: '2026-11-29T16:09:26+00:00'
-  https://blog.avas.space/what-i-read-47-2026/:
-    resolved_url: https://blog.avas.space/what-i-read-47-2026/
-    reason: no-endpoint
-    checked_at: '2026-11-29T16:09:26+00:00'
   https://chronicillnesstraumastudies.com/somatic-healing-chronic-illness-example/:
     resolved_url: https://chronicillnesstraumastudies.com/somatic-healing-chronic-illness-example/
     reason: no-endpoint
@@ -1736,3 +1672,79 @@ targets:
     resolved_url: https://www.google.com/sorry/index?continue=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D7LhiqjwdmOs&q=EgQDKp2lGLmcsdgGIjDnPFJPn7EN1Wf1XRD2htR_nx6oR2KO50MjxqItCHF7y2bQwIU-Mz4JzlsHc1jSqOEyAnJSWgFDYKvc27_WiJTGQw
     reason: discovery-http-429
     checked_at: '2026-11-29T16:09:30+00:00'
+  https://www.throughthefibrofog.com/hemp-seed-dressing/:
+    resolved_url: https://www.throughthefibrofog.com/hemp-seed-dressing/
+    reason: no-endpoint
+    checked_at: '2026-11-30T15:12:07+00:00'
+  https://meassociation.org.uk/2026/11/physios-for-me-survey-please-share-your-experiences-of-physiotherapy/:
+    resolved_url: https://meassociation.org.uk/2026/11/physios-for-me-survey-please-share-your-experiences-of-physiotherapy/
+    reason: no-endpoint
+    checked_at: '2026-11-30T15:12:09+00:00'
+  https://blog.avas.space/rosebudthorn-nov26/:
+    resolved_url: https://blog.avas.space/rosebudthorn-nov26/
+    reason: no-endpoint
+    checked_at: '2026-11-30T15:12:10+00:00'
+  https://blog.avas.space/the-accommodations-competition/:
+    resolved_url: https://blog.avas.space/the-accommodations-competition/
+    reason: no-endpoint
+    checked_at: '2026-11-30T15:12:10+00:00'
+  https://www.youtube.com/watch?v=8w2uChy8-IU:
+    resolved_url: https://www.youtube.com/watch?v=8w2uChy8-IU
+    reason: no-endpoint
+    checked_at: '2026-11-30T15:12:11+00:00'
+  https://hillaryjohnson.substack.com/p/how-i-got-that-story-redux:
+    resolved_url: https://hillaryjohnson.substack.com/p/how-i-got-that-story-redux
+    reason: discovery-http-403
+    checked_at: '2026-11-30T15:12:11+00:00'
+  https://www.youtube.com/watch?v=N7-kZCBU1do:
+    resolved_url: https://www.youtube.com/watch?v=N7-kZCBU1do
+    reason: no-endpoint
+    checked_at: '2026-11-30T15:12:11+00:00'
+  https://www.youtube.com/watch?v=QlUMsEkXdCQ:
+    resolved_url: https://www.youtube.com/watch?v=QlUMsEkXdCQ
+    reason: no-endpoint
+    checked_at: '2026-11-30T15:12:11+00:00'
+  https://corinnesegura.substack.com/p/closes-1159pm-et-last-chance:
+    resolved_url: https://corinnesegura.substack.com/p/closes-1159pm-et-last-chance
+    reason: discovery-http-403
+    checked_at: '2026-11-30T15:12:12+00:00'
+  https://meassociation.org.uk/2026/11/the-me-association-chairmans-statement-2026/:
+    resolved_url: https://meassociation.org.uk/2026/11/the-me-association-chairmans-statement-2026/
+    reason: no-endpoint
+    checked_at: '2026-11-30T15:12:13+00:00'
+  https://www.youtube.com/watch?v=OGSwBeasfbE:
+    resolved_url: https://www.youtube.com/watch?v=OGSwBeasfbE
+    reason: no-endpoint
+    checked_at: '2026-11-30T15:12:13+00:00'
+  https://meassociation.org.uk/2026/11/the-timms-reviews-final-report-has-been-published/:
+    resolved_url: https://meassociation.org.uk/2026/11/the-timms-reviews-final-report-has-been-published/
+    reason: no-endpoint
+    checked_at: '2026-11-30T15:12:16+00:00'
+  https://www.healthrising.org/blog/2026/11/25/melissa-venous-compression-me-cfs/:
+    resolved_url: https://www.healthrising.org/blog/2026/11/25/melissa-venous-compression-me-cfs/
+    reason: no-endpoint
+    checked_at: '2026-11-30T15:12:18+00:00'
+  https://virology.ws/2026/11/24/trial-by-error-is-rehabilitation-a-misnomer-in-me-cfs-and-long-covid-care/:
+    resolved_url: https://virology.ws/2026/11/24/trial-by-error-is-rehabilitation-a-misnomer-in-me-cfs-and-long-covid-care/
+    reason: no-endpoint
+    checked_at: '2026-11-30T15:12:19+00:00'
+  ? https://meassociation.org.uk/2026/11/raising-awareness-through-theatre-two-trustees-watch-a-powerful-play-set-for-national-tour/
+  : resolved_url: https://meassociation.org.uk/2026/11/raising-awareness-through-theatre-two-trustees-watch-a-powerful-play-set-for-national-tour/
+    reason: no-endpoint
+    checked_at: '2026-11-30T15:12:22+00:00'
+  ? https://thesicktimes.org/2026/11/24/mouse-models-could-be-the-next-step-toward-understanding-long-covid-heres-how-scientists-are-developing-them/
+  : resolved_url: https://thesicktimes.org/2026/11/24/mouse-models-could-be-the-next-step-toward-understanding-long-covid-heres-how-scientists-are-developing-them/
+    reason: no-endpoint
+    checked_at: '2026-11-30T15:12:23+00:00'
+  https://trialbyerror.org/2026/11/23/is-rehabilitation-a-misnomer-in-me-cfs-and-long-covid-care/:
+    resolved_url: https://trialbyerror.org/2026/11/23/is-rehabilitation-a-misnomer-in-me-cfs-and-long-covid-care/
+    reason: no-endpoint
+    checked_at: '2026-11-30T15:12:23+00:00'
+  https://www.throughthefibrofog.com/high-fiber-smoothie-recipes/:
+    resolved_url: https://www.throughthefibrofog.com/high-fiber-smoothie-recipes/
+    reason: no-endpoint
+    checked_at: '2026-11-30T15:12:24+00:00'
+  https://blog.avas.space/what-i-read-47-2026/:
+    resolved_url: https://blog.avas.space/what-i-read-47-2026/
+    reason: no-endpoint
+    checked_at: '2026-11-30T15:12:24+00:00'
