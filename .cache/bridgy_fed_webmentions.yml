@@ -7656,10 +7656,12 @@ posts:
       updated_at: '2026-11-30T15:12:07+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2026-11-30T15:12:07+00:00'
       verified_targets:
       - ap
+      - bsky
+      verified_at: '2026-12-01T06:37:55+00:00'
   physios-for-me-survey-please-share-your-experiences-of-physiotherapy-13cf3544c6:
     source_url: https://nuchronic.uk/item/physios-for-me-survey-please-share-your-experiences-of-physiotherapy-13cf3544c6/
     bridgy:
@@ -7668,10 +7670,12 @@ posts:
       updated_at: '2026-11-30T15:12:08+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2026-11-30T15:12:08+00:00'
       verified_targets:
       - ap
+      - bsky
+      verified_at: '2026-12-01T06:37:54+00:00'
   rose-bud-thorn-november-2026-e73b90ac30:
     source_url: https://nuchronic.uk/item/rose-bud-thorn-november-2026-e73b90ac30/
     bridgy:
@@ -7680,7 +7684,21 @@ posts:
       updated_at: '2026-11-30T15:12:09+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2026-11-30T15:12:10+00:00'
+      verified_targets:
+      - ap
+      - bsky
+      verified_at: '2026-12-01T06:37:54+00:00'
+  some-comedians-are-making-long-covid-a-punchline-we-can-fight-back-one-joke-at-a-ad667d7736:
+    source_url: https://nuchronic.uk/item/some-comedians-are-making-long-covid-a-punchline-we-can-fight-back-one-joke-at-a-ad667d7736/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-12-01T06:37:53+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-12-01T06:37:53+00:00'
       verified_targets:
       - ap

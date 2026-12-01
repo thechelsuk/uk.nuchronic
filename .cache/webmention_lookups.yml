@@ -2047,72 +2047,64 @@ targets:
   https://fed.brid.gy/:
     resolved_url: https://fed.brid.gy/
     endpoint: https://fed.brid.gy/webmention
-    checked_at: '2026-11-30T15:12:07+00:00'
-  https://www.throughthefibrofog.com/hemp-seed-dressing/:
-    resolved_url: https://www.throughthefibrofog.com/hemp-seed-dressing/
+    checked_at: '2026-12-01T06:37:53+00:00'
+  https://thesicktimes.org/2026/11/30/some-comedians-are-making-long-covid-a-punchline-we-can-fight-back-one-joke-at-a-time/:
+    resolved_url: https://thesicktimes.org/2026/11/30/some-comedians-are-making-long-covid-a-punchline-we-can-fight-back-one-joke-at-a-time/
     endpoint: ''
-    checked_at: '2026-11-30T15:12:07+00:00'
-  https://meassociation.org.uk/2026/11/physios-for-me-survey-please-share-your-experiences-of-physiotherapy/:
-    resolved_url: https://meassociation.org.uk/2026/11/physios-for-me-survey-please-share-your-experiences-of-physiotherapy/
-    endpoint: ''
-    checked_at: '2026-11-30T15:12:09+00:00'
+    checked_at: '2026-12-01T06:37:53+00:00'
   https://blog.avas.space/rosebudthorn-nov26/:
     resolved_url: https://blog.avas.space/rosebudthorn-nov26/
     endpoint: ''
-    checked_at: '2026-11-30T15:12:10+00:00'
+    checked_at: '2026-12-01T06:37:54+00:00'
+  https://meassociation.org.uk/2026/11/physios-for-me-survey-please-share-your-experiences-of-physiotherapy/:
+    resolved_url: https://meassociation.org.uk/2026/11/physios-for-me-survey-please-share-your-experiences-of-physiotherapy/
+    endpoint: ''
+    checked_at: '2026-12-01T06:37:55+00:00'
+  https://www.throughthefibrofog.com/hemp-seed-dressing/:
+    resolved_url: https://www.throughthefibrofog.com/hemp-seed-dressing/
+    endpoint: ''
+    checked_at: '2026-12-01T06:37:55+00:00'
   https://blog.avas.space/the-accommodations-competition/:
     resolved_url: https://blog.avas.space/the-accommodations-competition/
     endpoint: ''
-    checked_at: '2026-11-30T15:12:10+00:00'
-  https://www.youtube.com/watch?v=8w2uChy8-IU:
-    resolved_url: https://www.youtube.com/watch?v=8w2uChy8-IU
+    checked_at: '2026-12-01T06:37:55+00:00'
+  https://hillaryjohnson.substack.com/p/how-i-got-that-story-redux:
+    resolved_url: https://hillaryjohnson.substack.com/p/how-i-got-that-story-redux
     endpoint: ''
-    checked_at: '2026-11-30T15:12:11+00:00'
-  https://www.youtube.com/watch?v=N7-kZCBU1do:
-    resolved_url: https://www.youtube.com/watch?v=N7-kZCBU1do
-    endpoint: ''
-    checked_at: '2026-11-30T15:12:11+00:00'
-  https://www.youtube.com/watch?v=QlUMsEkXdCQ:
-    resolved_url: https://www.youtube.com/watch?v=QlUMsEkXdCQ
-    endpoint: ''
-    checked_at: '2026-11-30T15:12:11+00:00'
+    checked_at: '2026-12-01T06:37:56+00:00'
   https://meassociation.org.uk/2026/11/the-me-association-chairmans-statement-2026/:
     resolved_url: https://meassociation.org.uk/2026/11/the-me-association-chairmans-statement-2026/
     endpoint: ''
-    checked_at: '2026-11-30T15:12:13+00:00'
-  https://www.youtube.com/watch?v=OGSwBeasfbE:
-    resolved_url: https://www.youtube.com/watch?v=OGSwBeasfbE
-    endpoint: ''
-    checked_at: '2026-11-30T15:12:13+00:00'
+    checked_at: '2026-12-01T06:37:58+00:00'
   https://meassociation.org.uk/2026/11/the-timms-reviews-final-report-has-been-published/:
     resolved_url: https://meassociation.org.uk/2026/11/the-timms-reviews-final-report-has-been-published/
     endpoint: ''
-    checked_at: '2026-11-30T15:12:16+00:00'
+    checked_at: '2026-12-01T06:37:59+00:00'
   https://www.healthrising.org/blog/2026/11/25/melissa-venous-compression-me-cfs/:
     resolved_url: https://www.healthrising.org/blog/2026/11/25/melissa-venous-compression-me-cfs/
     endpoint: ''
-    checked_at: '2026-11-30T15:12:18+00:00'
+    checked_at: '2026-12-01T06:38:00+00:00'
   https://virology.ws/2026/11/24/trial-by-error-is-rehabilitation-a-misnomer-in-me-cfs-and-long-covid-care/:
     resolved_url: https://virology.ws/2026/11/24/trial-by-error-is-rehabilitation-a-misnomer-in-me-cfs-and-long-covid-care/
     endpoint: ''
-    checked_at: '2026-11-30T15:12:19+00:00'
+    checked_at: '2026-12-01T06:38:01+00:00'
   ? https://meassociation.org.uk/2026/11/raising-awareness-through-theatre-two-trustees-watch-a-powerful-play-set-for-national-tour/
   : resolved_url: https://meassociation.org.uk/2026/11/raising-awareness-through-theatre-two-trustees-watch-a-powerful-play-set-for-national-tour/
     endpoint: ''
-    checked_at: '2026-11-30T15:12:22+00:00'
+    checked_at: '2026-12-01T06:38:02+00:00'
   ? https://thesicktimes.org/2026/11/24/mouse-models-could-be-the-next-step-toward-understanding-long-covid-heres-how-scientists-are-developing-them/
   : resolved_url: https://thesicktimes.org/2026/11/24/mouse-models-could-be-the-next-step-toward-understanding-long-covid-heres-how-scientists-are-developing-them/
     endpoint: ''
-    checked_at: '2026-11-30T15:12:23+00:00'
+    checked_at: '2026-12-01T06:38:02+00:00'
   https://trialbyerror.org/2026/11/23/is-rehabilitation-a-misnomer-in-me-cfs-and-long-covid-care/:
     resolved_url: https://trialbyerror.org/2026/11/23/is-rehabilitation-a-misnomer-in-me-cfs-and-long-covid-care/
     endpoint: ''
-    checked_at: '2026-11-30T15:12:23+00:00'
+    checked_at: '2026-12-01T06:38:02+00:00'
   https://www.throughthefibrofog.com/high-fiber-smoothie-recipes/:
     resolved_url: https://www.throughthefibrofog.com/high-fiber-smoothie-recipes/
     endpoint: ''
-    checked_at: '2026-11-30T15:12:24+00:00'
+    checked_at: '2026-12-01T06:38:02+00:00'
   https://blog.avas.space/what-i-read-47-2026/:
     resolved_url: https://blog.avas.space/what-i-read-47-2026/
     endpoint: ''
-    checked_at: '2026-11-30T15:12:24+00:00'
+    checked_at: '2026-12-01T06:38:03+00:00'
