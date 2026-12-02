@@ -7712,10 +7712,12 @@ posts:
       updated_at: '2026-12-02T04:14:21+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2026-12-02T04:14:21+00:00'
       verified_targets:
       - ap
+      - bsky
+      verified_at: '2026-12-02T12:31:50+00:00'
   health-risings-winter-big-little-fundraising-drive-is-finally-on-7c95560906:
     source_url: https://nuchronic.uk/item/health-risings-winter-big-little-fundraising-drive-is-finally-on-7c95560906/
     bridgy:
@@ -7724,7 +7726,21 @@ posts:
       updated_at: '2026-12-02T04:14:23+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2026-12-02T04:14:23+00:00'
+      verified_targets:
+      - ap
+      - bsky
+      verified_at: '2026-12-02T12:31:48+00:00'
+  the-patient-experience-what-the-ibd-community-has-to-say-about-tremfya-1db16d6ebb:
+    source_url: https://nuchronic.uk/item/the-patient-experience-what-the-ibd-community-has-to-say-about-tremfya-1db16d6ebb/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-12-02T12:31:47+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-12-02T12:31:48+00:00'
       verified_targets:
       - ap
