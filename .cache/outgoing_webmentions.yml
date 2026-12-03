@@ -5667,7 +5667,7 @@ posts:
       https://virology.ws/2026/11/24/trial-by-error-is-rehabilitation-a-misnomer-in-me-cfs-and-long-covid-care/:
         target_url: https://virology.ws/2026/11/24/trial-by-error-is-rehabilitation-a-misnomer-in-me-cfs-and-long-covid-care/
         resolved_url: https://virology.ws/2026/11/24/trial-by-error-is-rehabilitation-a-misnomer-in-me-cfs-and-long-covid-care/
-        updated_at: '2026-12-02T12:32:11+00:00'
+        updated_at: '2026-12-03T04:47:41+00:00'
         source_format_version: 2
         status: skipped
         reason: no-endpoint
@@ -5727,7 +5727,7 @@ posts:
       https://meassociation.org.uk/2026/11/the-timms-reviews-final-report-has-been-published/:
         target_url: https://meassociation.org.uk/2026/11/the-timms-reviews-final-report-has-been-published/
         resolved_url: https://meassociation.org.uk/2026/11/the-timms-reviews-final-report-has-been-published/
-        updated_at: '2026-12-02T12:32:08+00:00'
+        updated_at: '2026-12-03T04:47:39+00:00'
         source_format_version: 2
         status: skipped
         reason: no-endpoint
@@ -5737,7 +5737,7 @@ posts:
       https://www.healthrising.org/blog/2026/11/25/melissa-venous-compression-me-cfs/:
         target_url: https://www.healthrising.org/blog/2026/11/25/melissa-venous-compression-me-cfs/
         resolved_url: https://www.healthrising.org/blog/2026/11/25/melissa-venous-compression-me-cfs/
-        updated_at: '2026-12-02T12:32:09+00:00'
+        updated_at: '2026-12-03T04:47:40+00:00'
         source_format_version: 2
         status: skipped
         reason: no-endpoint
@@ -5747,7 +5747,7 @@ posts:
       https://www.youtube.com/watch?v=OGSwBeasfbE:
         target_url: https://www.youtube.com/watch?v=OGSwBeasfbE
         resolved_url: https://www.youtube.com/watch?v=OGSwBeasfbE
-        updated_at: '2026-12-02T12:32:06+00:00'
+        updated_at: '2026-12-03T04:47:38+00:00'
         source_format_version: 2
         status: skipped
         reason: no-endpoint
@@ -5757,7 +5757,7 @@ posts:
       https://meassociation.org.uk/2026/11/the-me-association-chairmans-statement-2026/:
         target_url: https://meassociation.org.uk/2026/11/the-me-association-chairmans-statement-2026/
         resolved_url: https://meassociation.org.uk/2026/11/the-me-association-chairmans-statement-2026/
-        updated_at: '2026-12-02T12:32:06+00:00'
+        updated_at: '2026-12-03T04:47:38+00:00'
         source_format_version: 2
         status: skipped
         reason: no-endpoint
@@ -5767,7 +5767,7 @@ posts:
       https://www.youtube.com/watch?v=QlUMsEkXdCQ:
         target_url: https://www.youtube.com/watch?v=QlUMsEkXdCQ
         resolved_url: https://www.youtube.com/watch?v=QlUMsEkXdCQ
-        updated_at: '2026-12-02T12:31:57+00:00'
+        updated_at: '2026-12-03T04:47:36+00:00'
         source_format_version: 2
         status: skipped
         reason: no-endpoint
@@ -5777,7 +5777,7 @@ posts:
       https://www.youtube.com/watch?v=N7-kZCBU1do:
         target_url: https://www.youtube.com/watch?v=N7-kZCBU1do
         resolved_url: https://www.youtube.com/watch?v=N7-kZCBU1do
-        updated_at: '2026-12-02T12:31:57+00:00'
+        updated_at: '2026-12-03T04:47:36+00:00'
         source_format_version: 2
         status: skipped
         reason: no-endpoint
@@ -5786,28 +5786,28 @@ posts:
     targets:
       https://corinnesegura.substack.com/p/closes-1159pm-et-last-chance:
         target_url: https://corinnesegura.substack.com/p/closes-1159pm-et-last-chance
-        resolved_url: https://corinnesegura.substack.com/closes-1159pm-et-last-chance
-        updated_at: '2026-12-02T12:31:58+00:00'
+        resolved_url: https://corinnesegura.substack.com/p/closes-1159pm-et-last-chance
+        updated_at: '2026-12-03T04:47:37+00:00'
         source_format_version: 2
         status: skipped
-        reason: discovery-http-404
+        reason: discovery-http-403
   how-i-got-that-story-redux-82d6871cd8:
     source_url: https://nuchronic.uk/item/how-i-got-that-story-redux-82d6871cd8/
     targets:
       https://hillaryjohnson.substack.com/p/how-i-got-that-story-redux:
         target_url: https://hillaryjohnson.substack.com/p/how-i-got-that-story-redux
         resolved_url: https://hillaryjohnson.substack.com/p/how-i-got-that-story-redux
-        updated_at: '2026-12-02T12:31:57+00:00'
+        updated_at: '2026-12-03T04:47:36+00:00'
         source_format_version: 2
         status: skipped
-        reason: no-endpoint
+        reason: discovery-http-403
   s4c-very-severe-me-cfs-8c43ebaf65:
     source_url: https://nuchronic.uk/item/s4c-very-severe-me-cfs-8c43ebaf65/
     targets:
       https://www.youtube.com/watch?v=8w2uChy8-IU:
         target_url: https://www.youtube.com/watch?v=8w2uChy8-IU
         resolved_url: https://www.youtube.com/watch?v=8w2uChy8-IU
-        updated_at: '2026-12-02T12:31:56+00:00'
+        updated_at: '2026-12-03T04:47:36+00:00'
         source_format_version: 2
         status: skipped
         reason: no-endpoint
@@ -5817,7 +5817,7 @@ posts:
       https://blog.avas.space/the-accommodations-competition/:
         target_url: https://blog.avas.space/the-accommodations-competition/
         resolved_url: https://blog.avas.space/the-accommodations-competition/
-        updated_at: '2026-12-02T12:31:56+00:00'
+        updated_at: '2026-12-03T04:47:36+00:00'
         source_format_version: 2
         status: skipped
         reason: no-endpoint
@@ -5827,7 +5827,7 @@ posts:
       https://www.throughthefibrofog.com/hemp-seed-dressing/:
         target_url: https://www.throughthefibrofog.com/hemp-seed-dressing/
         resolved_url: https://www.throughthefibrofog.com/hemp-seed-dressing/
-        updated_at: '2026-12-02T12:31:56+00:00'
+        updated_at: '2026-12-03T04:47:36+00:00'
         source_format_version: 2
         status: skipped
         reason: no-endpoint
@@ -5837,7 +5837,7 @@ posts:
       https://meassociation.org.uk/2026/11/physios-for-me-survey-please-share-your-experiences-of-physiotherapy/:
         target_url: https://meassociation.org.uk/2026/11/physios-for-me-survey-please-share-your-experiences-of-physiotherapy/
         resolved_url: https://meassociation.org.uk/2026/11/physios-for-me-survey-please-share-your-experiences-of-physiotherapy/
-        updated_at: '2026-12-02T12:31:56+00:00'
+        updated_at: '2026-12-03T04:47:35+00:00'
         source_format_version: 2
         status: skipped
         reason: no-endpoint
@@ -5847,7 +5847,7 @@ posts:
       https://blog.avas.space/rosebudthorn-nov26/:
         target_url: https://blog.avas.space/rosebudthorn-nov26/
         resolved_url: https://blog.avas.space/rosebudthorn-nov26/
-        updated_at: '2026-12-02T12:31:50+00:00'
+        updated_at: '2026-12-03T04:47:34+00:00'
         source_format_version: 2
         status: skipped
         reason: no-endpoint
@@ -5857,7 +5857,7 @@ posts:
       https://thesicktimes.org/2026/11/30/some-comedians-are-making-long-covid-a-punchline-we-can-fight-back-one-joke-at-a-time/:
         target_url: https://thesicktimes.org/2026/11/30/some-comedians-are-making-long-covid-a-punchline-we-can-fight-back-one-joke-at-a-time/
         resolved_url: https://thesicktimes.org/2026/11/30/some-comedians-are-making-long-covid-a-punchline-we-can-fight-back-one-joke-at-a-time/
-        updated_at: '2026-12-02T12:31:50+00:00'
+        updated_at: '2026-12-03T04:47:34+00:00'
         source_format_version: 2
         status: skipped
         reason: no-endpoint
@@ -5867,7 +5867,7 @@ posts:
       ? https://thesicktimes.org/2026/12/01/congress-latest-2027-budget-drafts-mention-long-covid-and-me-but-with-limited-explicit-funding/
       : target_url: https://thesicktimes.org/2026/12/01/congress-latest-2027-budget-drafts-mention-long-covid-and-me-but-with-limited-explicit-funding/
         resolved_url: https://thesicktimes.org/2026/12/01/congress-latest-2027-budget-drafts-mention-long-covid-and-me-but-with-limited-explicit-funding/
-        updated_at: '2026-12-02T12:31:50+00:00'
+        updated_at: '2026-12-03T04:47:33+00:00'
         source_format_version: 2
         status: skipped
         reason: no-endpoint
@@ -5877,7 +5877,7 @@ posts:
       https://www.healthrising.org/blog/2026/12/01/health-risings-winter-big-little-fundraising-drive-is-finally-on/:
         target_url: https://www.healthrising.org/blog/2026/12/01/health-risings-winter-big-little-fundraising-drive-is-finally-on/
         resolved_url: https://www.healthrising.org/blog/2026/12/01/health-risings-winter-big-little-fundraising-drive-is-finally-on/
-        updated_at: '2026-12-02T12:31:50+00:00'
+        updated_at: '2026-12-03T04:47:31+00:00'
         source_format_version: 2
         status: skipped
         reason: no-endpoint
@@ -5887,7 +5887,27 @@ posts:
       https://lightscameracrohns.com/2026/12/02/the-patient-experience-what-the-ibd-community-has-to-say-about-tremfya/:
         target_url: https://lightscameracrohns.com/2026/12/02/the-patient-experience-what-the-ibd-community-has-to-say-about-tremfya/
         resolved_url: https://lightscameracrohns.com/2026/12/02/the-patient-experience-what-the-ibd-community-has-to-say-about-tremfya/
-        updated_at: '2026-12-02T12:31:48+00:00'
+        updated_at: '2026-12-03T04:47:30+00:00'
+        source_format_version: 2
+        status: skipped
+        reason: no-endpoint
+  mini-mum-update-pneumonia-hospital-holidays-galore-49bca322e7:
+    source_url: https://nuchronic.uk/item/mini-mum-update-pneumonia-hospital-holidays-galore-49bca322e7/
+    targets:
+      https://invisiblyme.com/minimumupdate-2026-pneumonia/:
+        target_url: https://invisiblyme.com/minimumupdate-2026-pneumonia/
+        resolved_url: https://invisiblyme.com/minimumupdate-2026-pneumonia/
+        updated_at: '2026-12-03T04:47:27+00:00'
+        source_format_version: 2
+        status: skipped
+        reason: no-endpoint
+  the-rosetta-stone-study-needs-volunteers-as-healthy-controls-can-you-help-d0a959179c:
+    source_url: https://nuchronic.uk/item/the-rosetta-stone-study-needs-volunteers-as-healthy-controls-can-you-help-d0a959179c/
+    targets:
+      https://meassociation.org.uk/2026/12/the-rosetta-stone-study-needs-volunteers-as-healthy-controls-can-you-help/:
+        target_url: https://meassociation.org.uk/2026/12/the-rosetta-stone-study-needs-volunteers-as-healthy-controls-can-you-help/
+        resolved_url: https://meassociation.org.uk/2026/12/the-rosetta-stone-study-needs-volunteers-as-healthy-controls-can-you-help/
+        updated_at: '2026-12-03T04:47:29+00:00'
         source_format_version: 2
         status: skipped
         reason: no-endpoint
