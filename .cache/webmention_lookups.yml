@@ -2064,66 +2064,6 @@ targets:
     resolved_url: https://trialbyerror.org/2026/11/23/is-rehabilitation-a-misnomer-in-me-cfs-and-long-covid-care/
     endpoint: ''
     checked_at: '2026-12-02T04:14:32+00:00'
-  https://fed.brid.gy/:
-    resolved_url: https://fed.brid.gy/
-    endpoint: https://fed.brid.gy/webmention
-    checked_at: '2026-12-03T04:47:26+00:00'
-  https://invisiblyme.com/minimumupdate-2026-pneumonia/:
-    resolved_url: https://invisiblyme.com/minimumupdate-2026-pneumonia/
-    endpoint: ''
-    checked_at: '2026-12-03T04:47:27+00:00'
-  https://meassociation.org.uk/2026/12/the-rosetta-stone-study-needs-volunteers-as-healthy-controls-can-you-help/:
-    resolved_url: https://meassociation.org.uk/2026/12/the-rosetta-stone-study-needs-volunteers-as-healthy-controls-can-you-help/
-    endpoint: ''
-    checked_at: '2026-12-03T04:47:29+00:00'
-  https://lightscameracrohns.com/2026/12/02/the-patient-experience-what-the-ibd-community-has-to-say-about-tremfya/:
-    resolved_url: https://lightscameracrohns.com/2026/12/02/the-patient-experience-what-the-ibd-community-has-to-say-about-tremfya/
-    endpoint: ''
-    checked_at: '2026-12-03T04:47:30+00:00'
-  https://www.healthrising.org/blog/2026/12/01/health-risings-winter-big-little-fundraising-drive-is-finally-on/:
-    resolved_url: https://www.healthrising.org/blog/2026/12/01/health-risings-winter-big-little-fundraising-drive-is-finally-on/
-    endpoint: ''
-    checked_at: '2026-12-03T04:47:31+00:00'
-  ? https://thesicktimes.org/2026/12/01/congress-latest-2027-budget-drafts-mention-long-covid-and-me-but-with-limited-explicit-funding/
-  : resolved_url: https://thesicktimes.org/2026/12/01/congress-latest-2027-budget-drafts-mention-long-covid-and-me-but-with-limited-explicit-funding/
-    endpoint: ''
-    checked_at: '2026-12-03T04:47:33+00:00'
-  https://thesicktimes.org/2026/11/30/some-comedians-are-making-long-covid-a-punchline-we-can-fight-back-one-joke-at-a-time/:
-    resolved_url: https://thesicktimes.org/2026/11/30/some-comedians-are-making-long-covid-a-punchline-we-can-fight-back-one-joke-at-a-time/
-    endpoint: ''
-    checked_at: '2026-12-03T04:47:34+00:00'
-  https://blog.avas.space/rosebudthorn-nov26/:
-    resolved_url: https://blog.avas.space/rosebudthorn-nov26/
-    endpoint: ''
-    checked_at: '2026-12-03T04:47:34+00:00'
-  https://meassociation.org.uk/2026/11/physios-for-me-survey-please-share-your-experiences-of-physiotherapy/:
-    resolved_url: https://meassociation.org.uk/2026/11/physios-for-me-survey-please-share-your-experiences-of-physiotherapy/
-    endpoint: ''
-    checked_at: '2026-12-03T04:47:35+00:00'
-  https://www.throughthefibrofog.com/hemp-seed-dressing/:
-    resolved_url: https://www.throughthefibrofog.com/hemp-seed-dressing/
-    endpoint: ''
-    checked_at: '2026-12-03T04:47:36+00:00'
-  https://blog.avas.space/the-accommodations-competition/:
-    resolved_url: https://blog.avas.space/the-accommodations-competition/
-    endpoint: ''
-    checked_at: '2026-12-03T04:47:36+00:00'
-  https://www.youtube.com/watch?v=8w2uChy8-IU:
-    resolved_url: https://www.youtube.com/watch?v=8w2uChy8-IU
-    endpoint: ''
-    checked_at: '2026-12-03T04:47:36+00:00'
-  https://www.youtube.com/watch?v=N7-kZCBU1do:
-    resolved_url: https://www.youtube.com/watch?v=N7-kZCBU1do
-    endpoint: ''
-    checked_at: '2026-12-03T04:47:36+00:00'
-  https://www.youtube.com/watch?v=QlUMsEkXdCQ:
-    resolved_url: https://www.youtube.com/watch?v=QlUMsEkXdCQ
-    endpoint: ''
-    checked_at: '2026-12-03T04:47:36+00:00'
-  https://meassociation.org.uk/2026/11/the-me-association-chairmans-statement-2026/:
-    resolved_url: https://meassociation.org.uk/2026/11/the-me-association-chairmans-statement-2026/
-    endpoint: ''
-    checked_at: '2026-12-03T04:47:38+00:00'
   https://www.youtube.com/watch?v=OGSwBeasfbE:
     resolved_url: https://www.youtube.com/watch?v=OGSwBeasfbE
     endpoint: ''
@@ -2140,3 +2080,75 @@ targets:
     resolved_url: https://virology.ws/2026/11/24/trial-by-error-is-rehabilitation-a-misnomer-in-me-cfs-and-long-covid-care/
     endpoint: ''
     checked_at: '2026-12-03T04:47:41+00:00'
+  https://fed.brid.gy/:
+    resolved_url: https://fed.brid.gy/
+    endpoint: https://fed.brid.gy/webmention
+    checked_at: '2026-12-04T05:57:46+00:00'
+  https://meassociation.org.uk/2026/12/impact-report-2025-26/:
+    resolved_url: https://meassociation.org.uk/2026/12/impact-report-2025-26/
+    endpoint: ''
+    checked_at: '2026-12-04T05:57:48+00:00'
+  https://virology.ws/2026/12/03/measles-uneliminated/:
+    resolved_url: https://virology.ws/2026/12/03/measles-uneliminated/
+    endpoint: ''
+    checked_at: '2026-12-04T05:57:49+00:00'
+  https://thechels.uk/keyboard-review-n80-m87:
+    resolved_url: https://thechels.uk/keyboard-review-n80-m87
+    endpoint: https://webmention.io/thechels.uk/webmention
+    checked_at: '2026-12-04T05:57:50+00:00'
+  https://meassociation.org.uk/2026/12/the-rosetta-stone-study-needs-volunteers-as-healthy-controls-can-you-help/:
+    resolved_url: https://meassociation.org.uk/2026/12/the-rosetta-stone-study-needs-volunteers-as-healthy-controls-can-you-help/
+    endpoint: ''
+    checked_at: '2026-12-04T05:57:51+00:00'
+  https://lightscameracrohns.com/2026/12/02/the-patient-experience-what-the-ibd-community-has-to-say-about-tremfya/:
+    resolved_url: https://lightscameracrohns.com/2026/12/02/the-patient-experience-what-the-ibd-community-has-to-say-about-tremfya/
+    endpoint: ''
+    checked_at: '2026-12-04T05:57:52+00:00'
+  https://invisiblyme.com/minimumupdate-2026-pneumonia/:
+    resolved_url: https://invisiblyme.com/minimumupdate-2026-pneumonia/
+    endpoint: ''
+    checked_at: '2026-12-04T05:57:52+00:00'
+  https://www.healthrising.org/blog/2026/12/01/health-risings-winter-big-little-fundraising-drive-is-finally-on/:
+    resolved_url: https://www.healthrising.org/blog/2026/12/01/health-risings-winter-big-little-fundraising-drive-is-finally-on/
+    endpoint: ''
+    checked_at: '2026-12-04T05:57:54+00:00'
+  ? https://thesicktimes.org/2026/12/01/congress-latest-2027-budget-drafts-mention-long-covid-and-me-but-with-limited-explicit-funding/
+  : resolved_url: https://thesicktimes.org/2026/12/01/congress-latest-2027-budget-drafts-mention-long-covid-and-me-but-with-limited-explicit-funding/
+    endpoint: ''
+    checked_at: '2026-12-04T05:57:54+00:00'
+  https://thesicktimes.org/2026/11/30/some-comedians-are-making-long-covid-a-punchline-we-can-fight-back-one-joke-at-a-time/:
+    resolved_url: https://thesicktimes.org/2026/11/30/some-comedians-are-making-long-covid-a-punchline-we-can-fight-back-one-joke-at-a-time/
+    endpoint: ''
+    checked_at: '2026-12-04T05:57:54+00:00'
+  https://blog.avas.space/rosebudthorn-nov26/:
+    resolved_url: https://blog.avas.space/rosebudthorn-nov26/
+    endpoint: ''
+    checked_at: '2026-12-04T05:57:55+00:00'
+  https://meassociation.org.uk/2026/11/physios-for-me-survey-please-share-your-experiences-of-physiotherapy/:
+    resolved_url: https://meassociation.org.uk/2026/11/physios-for-me-survey-please-share-your-experiences-of-physiotherapy/
+    endpoint: ''
+    checked_at: '2026-12-04T05:57:55+00:00'
+  https://www.throughthefibrofog.com/hemp-seed-dressing/:
+    resolved_url: https://www.throughthefibrofog.com/hemp-seed-dressing/
+    endpoint: ''
+    checked_at: '2026-12-04T05:57:56+00:00'
+  https://blog.avas.space/the-accommodations-competition/:
+    resolved_url: https://blog.avas.space/the-accommodations-competition/
+    endpoint: ''
+    checked_at: '2026-12-04T05:57:56+00:00'
+  https://www.youtube.com/watch?v=8w2uChy8-IU:
+    resolved_url: https://www.youtube.com/watch?v=8w2uChy8-IU
+    endpoint: ''
+    checked_at: '2026-12-04T05:57:56+00:00'
+  https://www.youtube.com/watch?v=N7-kZCBU1do:
+    resolved_url: https://www.youtube.com/watch?v=N7-kZCBU1do
+    endpoint: ''
+    checked_at: '2026-12-04T05:57:56+00:00'
+  https://www.youtube.com/watch?v=QlUMsEkXdCQ:
+    resolved_url: https://www.youtube.com/watch?v=QlUMsEkXdCQ
+    endpoint: ''
+    checked_at: '2026-12-04T05:57:56+00:00'
+  https://meassociation.org.uk/2026/11/the-me-association-chairmans-statement-2026/:
+    resolved_url: https://meassociation.org.uk/2026/11/the-me-association-chairmans-statement-2026/
+    endpoint: ''
+    checked_at: '2026-12-04T05:57:57+00:00'
