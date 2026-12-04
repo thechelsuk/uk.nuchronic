@@ -7782,10 +7782,12 @@ posts:
       updated_at: '2026-12-04T05:57:46+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2026-12-04T05:57:46+00:00'
       verified_targets:
       - ap
+      - bsky
+      verified_at: '2026-12-04T14:38:34+00:00'
   impact-report-2025-26-65d9fb6b6e:
     source_url: https://nuchronic.uk/item/impact-report-2025-26-65d9fb6b6e/
     bridgy:
@@ -7794,10 +7796,12 @@ posts:
       updated_at: '2026-12-04T05:57:46+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2026-12-04T05:57:47+00:00'
       verified_targets:
       - ap
+      - bsky
+      verified_at: '2026-12-04T14:38:23+00:00'
   measles-uneliminated-e778320b3d:
     source_url: https://nuchronic.uk/item/measles-uneliminated-e778320b3d/
     bridgy:
@@ -7806,10 +7810,12 @@ posts:
       updated_at: '2026-12-04T05:57:48+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2026-12-04T05:57:48+00:00'
       verified_targets:
       - ap
+      - bsky
+      verified_at: '2026-12-04T14:38:21+00:00'
   the-rk-n80-and-why-the-m87-might-be-next-3cebb5afe0:
     source_url: https://nuchronic.uk/item/the-rk-n80-and-why-the-m87-might-be-next-3cebb5afe0/
     bridgy:
@@ -7818,7 +7824,21 @@ posts:
       updated_at: '2026-12-04T05:57:50+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2026-12-04T05:57:50+00:00'
+      verified_targets:
+      - ap
+      - bsky
+      verified_at: '2026-12-04T14:38:21+00:00'
+  proper-interior-design-for-fantasy-species-58eb2a082d:
+    source_url: https://nuchronic.uk/item/proper-interior-design-for-fantasy-species-58eb2a082d/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-12-04T14:38:20+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-12-04T14:38:20+00:00'
       verified_targets:
       - ap
