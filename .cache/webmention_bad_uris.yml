@@ -1796,3 +1796,7 @@ targets:
     resolved_url: https://www.youtube.com/watch?v=N7-kZCBU1do
     reason: no-endpoint
     checked_at: '2026-12-04T22:26:59+00:00'
+  https://www.painscience.com/blog/pseudo-sciatica.html:
+    resolved_url: https://www.painscience.com/blog/pseudo-sciatica.html
+    reason: no-endpoint
+    checked_at: '2026-12-05T04:12:13+00:00'

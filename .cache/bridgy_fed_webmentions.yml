@@ -7852,10 +7852,12 @@ posts:
       updated_at: '2026-12-04T22:26:47+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2026-12-04T22:26:47+00:00'
       verified_targets:
       - ap
+      - bsky
+      verified_at: '2026-12-05T04:12:14+00:00'
   the-stent-solution-how-freeing-narrowed-pelvic-veins-in-pots-and-me-cfs-may-help-5bba0c0097:
     source_url: https://nuchronic.uk/item/the-stent-solution-how-freeing-narrowed-pelvic-veins-in-pots-and-me-cfs-may-help-5bba0c0097/
     bridgy:
@@ -7864,7 +7866,21 @@ posts:
       updated_at: '2026-12-04T22:26:48+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2026-12-04T22:26:48+00:00'
+      verified_targets:
+      - ap
+      - bsky
+      verified_at: '2026-12-05T04:12:13+00:00'
+  pseudo-sciatica-a-pain-in-the-butt-that-comes-from-spinal-joints-member-post-15m-f73f26b8ee:
+    source_url: https://nuchronic.uk/item/pseudo-sciatica-a-pain-in-the-butt-that-comes-from-spinal-joints-member-post-15m-f73f26b8ee/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-12-05T04:12:13+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-12-05T04:12:13+00:00'
       verified_targets:
       - ap

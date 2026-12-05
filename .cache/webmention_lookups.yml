@@ -2164,3 +2164,7 @@ targets:
     resolved_url: https://www.healthrising.org/blog/2026/12/04/stents-pots-pelvis-me-cfs/
     endpoint: ''
     checked_at: '2026-12-04T22:26:50+00:00'
+  https://www.painscience.com/blog/pseudo-sciatica.html:
+    resolved_url: https://www.painscience.com/blog/pseudo-sciatica.html
+    endpoint: ''
+    checked_at: '2026-12-05T04:12:13+00:00'
