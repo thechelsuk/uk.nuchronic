@@ -7880,7 +7880,21 @@ posts:
       updated_at: '2026-12-05T04:12:13+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2026-12-05T04:12:13+00:00'
+      verified_targets:
+      - ap
+      - bsky
+      verified_at: '2026-12-06T03:47:51+00:00'
+  weaknotes-2026-12-05-05426c1247:
+    source_url: https://nuchronic.uk/item/weaknotes-2026-12-05-05426c1247/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-12-06T03:47:49+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-12-06T03:47:49+00:00'
       verified_targets:
       - ap

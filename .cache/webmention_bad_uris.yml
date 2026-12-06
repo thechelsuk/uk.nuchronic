@@ -1720,74 +1720,6 @@ targets:
     resolved_url: https://corinnesegura.substack.com/p/closes-1159pm-et-last-chance
     reason: discovery-http-403
     checked_at: '2026-12-04T14:38:40+00:00'
-  https://thesicktimes.org/2026/12/04/long-covid-is-more-isolating-than-wintering-in-antarctica/:
-    resolved_url: https://thesicktimes.org/2026/12/04/long-covid-is-more-isolating-than-wintering-in-antarctica/
-    reason: no-endpoint
-    checked_at: '2026-12-04T22:26:47+00:00'
-  https://www.healthrising.org/blog/2026/12/04/stents-pots-pelvis-me-cfs/:
-    resolved_url: https://www.healthrising.org/blog/2026/12/04/stents-pots-pelvis-me-cfs/
-    reason: no-endpoint
-    checked_at: '2026-12-04T22:26:50+00:00'
-  https://blog.avas.space/proper-interior-design-for-fantasy-species/:
-    resolved_url: https://blog.avas.space/proper-interior-design-for-fantasy-species/
-    reason: no-endpoint
-    checked_at: '2026-12-04T22:26:50+00:00'
-  https://virology.ws/2026/12/03/measles-uneliminated/:
-    resolved_url: https://virology.ws/2026/12/03/measles-uneliminated/
-    reason: no-endpoint
-    checked_at: '2026-12-04T22:26:51+00:00'
-  https://meassociation.org.uk/2026/12/impact-report-2025-26/:
-    resolved_url: https://meassociation.org.uk/2026/12/impact-report-2025-26/
-    reason: no-endpoint
-    checked_at: '2026-12-04T22:26:52+00:00'
-  https://meassociation.org.uk/2026/12/the-rosetta-stone-study-needs-volunteers-as-healthy-controls-can-you-help/:
-    resolved_url: https://meassociation.org.uk/2026/12/the-rosetta-stone-study-needs-volunteers-as-healthy-controls-can-you-help/
-    reason: no-endpoint
-    checked_at: '2026-12-04T22:26:53+00:00'
-  https://lightscameracrohns.com/2026/12/02/the-patient-experience-what-the-ibd-community-has-to-say-about-tremfya/:
-    resolved_url: https://lightscameracrohns.com/2026/12/02/the-patient-experience-what-the-ibd-community-has-to-say-about-tremfya/
-    reason: no-endpoint
-    checked_at: '2026-12-04T22:26:54+00:00'
-  https://invisiblyme.com/minimumupdate-2026-pneumonia/:
-    resolved_url: https://invisiblyme.com/minimumupdate-2026-pneumonia/
-    reason: no-endpoint
-    checked_at: '2026-12-04T22:26:54+00:00'
-  https://www.healthrising.org/blog/2026/12/01/health-risings-winter-big-little-fundraising-drive-is-finally-on/:
-    resolved_url: https://www.healthrising.org/blog/2026/12/01/health-risings-winter-big-little-fundraising-drive-is-finally-on/
-    reason: no-endpoint
-    checked_at: '2026-12-04T22:26:55+00:00'
-  ? https://thesicktimes.org/2026/12/01/congress-latest-2027-budget-drafts-mention-long-covid-and-me-but-with-limited-explicit-funding/
-  : resolved_url: https://thesicktimes.org/2026/12/01/congress-latest-2027-budget-drafts-mention-long-covid-and-me-but-with-limited-explicit-funding/
-    reason: no-endpoint
-    checked_at: '2026-12-04T22:26:57+00:00'
-  https://corinnesegura.substack.com/p/a-toxicologist-reviews-lead-safe:
-    resolved_url: https://corinnesegura.substack.com/p/a-toxicologist-reviews-lead-safe
-    reason: discovery-http-403
-    checked_at: '2026-12-04T22:26:57+00:00'
-  https://thesicktimes.org/2026/11/30/some-comedians-are-making-long-covid-a-punchline-we-can-fight-back-one-joke-at-a-time/:
-    resolved_url: https://thesicktimes.org/2026/11/30/some-comedians-are-making-long-covid-a-punchline-we-can-fight-back-one-joke-at-a-time/
-    reason: no-endpoint
-    checked_at: '2026-12-04T22:26:57+00:00'
-  https://blog.avas.space/rosebudthorn-nov26/:
-    resolved_url: https://blog.avas.space/rosebudthorn-nov26/
-    reason: no-endpoint
-    checked_at: '2026-12-04T22:26:58+00:00'
-  https://meassociation.org.uk/2026/11/physios-for-me-survey-please-share-your-experiences-of-physiotherapy/:
-    resolved_url: https://meassociation.org.uk/2026/11/physios-for-me-survey-please-share-your-experiences-of-physiotherapy/
-    reason: no-endpoint
-    checked_at: '2026-12-04T22:26:59+00:00'
-  https://www.throughthefibrofog.com/hemp-seed-dressing/:
-    resolved_url: https://www.throughthefibrofog.com/hemp-seed-dressing/
-    reason: no-endpoint
-    checked_at: '2026-12-04T22:26:59+00:00'
-  https://blog.avas.space/the-accommodations-competition/:
-    resolved_url: https://blog.avas.space/the-accommodations-competition/
-    reason: no-endpoint
-    checked_at: '2026-12-04T22:26:59+00:00'
-  https://www.youtube.com/watch?v=8w2uChy8-IU:
-    resolved_url: https://www.youtube.com/watch?v=8w2uChy8-IU
-    reason: no-endpoint
-    checked_at: '2026-12-04T22:26:59+00:00'
   https://hillaryjohnson.substack.com/p/how-i-got-that-story-redux:
     resolved_url: https://hillaryjohnson.substack.com/p/how-i-got-that-story-redux
     reason: discovery-http-403
@@ -1796,7 +1728,75 @@ targets:
     resolved_url: https://www.youtube.com/watch?v=N7-kZCBU1do
     reason: no-endpoint
     checked_at: '2026-12-04T22:26:59+00:00'
+  https://www.healthrising.org/blog/2026/12/04/stents-pots-pelvis-me-cfs/:
+    resolved_url: https://www.healthrising.org/blog/2026/12/04/stents-pots-pelvis-me-cfs/
+    reason: no-endpoint
+    checked_at: '2026-12-06T03:47:51+00:00'
   https://www.painscience.com/blog/pseudo-sciatica.html:
     resolved_url: https://www.painscience.com/blog/pseudo-sciatica.html
     reason: no-endpoint
-    checked_at: '2026-12-05T04:12:13+00:00'
+    checked_at: '2026-12-06T03:47:51+00:00'
+  https://blog.avas.space/proper-interior-design-for-fantasy-species/:
+    resolved_url: https://blog.avas.space/proper-interior-design-for-fantasy-species/
+    reason: no-endpoint
+    checked_at: '2026-12-06T03:47:52+00:00'
+  https://thesicktimes.org/2026/12/04/long-covid-is-more-isolating-than-wintering-in-antarctica/:
+    resolved_url: https://thesicktimes.org/2026/12/04/long-covid-is-more-isolating-than-wintering-in-antarctica/
+    reason: no-endpoint
+    checked_at: '2026-12-06T03:47:52+00:00'
+  https://virology.ws/2026/12/03/measles-uneliminated/:
+    resolved_url: https://virology.ws/2026/12/03/measles-uneliminated/
+    reason: no-endpoint
+    checked_at: '2026-12-06T03:47:53+00:00'
+  https://meassociation.org.uk/2026/12/impact-report-2025-26/:
+    resolved_url: https://meassociation.org.uk/2026/12/impact-report-2025-26/
+    reason: no-endpoint
+    checked_at: '2026-12-06T03:47:54+00:00'
+  https://meassociation.org.uk/2026/12/the-rosetta-stone-study-needs-volunteers-as-healthy-controls-can-you-help/:
+    resolved_url: https://meassociation.org.uk/2026/12/the-rosetta-stone-study-needs-volunteers-as-healthy-controls-can-you-help/
+    reason: no-endpoint
+    checked_at: '2026-12-06T03:47:55+00:00'
+  https://lightscameracrohns.com/2026/12/02/the-patient-experience-what-the-ibd-community-has-to-say-about-tremfya/:
+    resolved_url: https://lightscameracrohns.com/2026/12/02/the-patient-experience-what-the-ibd-community-has-to-say-about-tremfya/
+    reason: no-endpoint
+    checked_at: '2026-12-06T03:47:56+00:00'
+  https://invisiblyme.com/minimumupdate-2026-pneumonia/:
+    resolved_url: https://invisiblyme.com/minimumupdate-2026-pneumonia/
+    reason: no-endpoint
+    checked_at: '2026-12-06T03:47:56+00:00'
+  https://www.healthrising.org/blog/2026/12/01/health-risings-winter-big-little-fundraising-drive-is-finally-on/:
+    resolved_url: https://www.healthrising.org/blog/2026/12/01/health-risings-winter-big-little-fundraising-drive-is-finally-on/
+    reason: no-endpoint
+    checked_at: '2026-12-06T03:47:58+00:00'
+  ? https://thesicktimes.org/2026/12/01/congress-latest-2027-budget-drafts-mention-long-covid-and-me-but-with-limited-explicit-funding/
+  : resolved_url: https://thesicktimes.org/2026/12/01/congress-latest-2027-budget-drafts-mention-long-covid-and-me-but-with-limited-explicit-funding/
+    reason: no-endpoint
+    checked_at: '2026-12-06T03:48:00+00:00'
+  https://corinnesegura.substack.com/p/a-toxicologist-reviews-lead-safe:
+    resolved_url: https://corinnesegura.substack.com/p/a-toxicologist-reviews-lead-safe
+    reason: discovery-http-403
+    checked_at: '2026-12-06T03:48:00+00:00'
+  https://thesicktimes.org/2026/11/30/some-comedians-are-making-long-covid-a-punchline-we-can-fight-back-one-joke-at-a-time/:
+    resolved_url: https://thesicktimes.org/2026/11/30/some-comedians-are-making-long-covid-a-punchline-we-can-fight-back-one-joke-at-a-time/
+    reason: no-endpoint
+    checked_at: '2026-12-06T03:48:01+00:00'
+  https://blog.avas.space/rosebudthorn-nov26/:
+    resolved_url: https://blog.avas.space/rosebudthorn-nov26/
+    reason: no-endpoint
+    checked_at: '2026-12-06T03:48:01+00:00'
+  https://meassociation.org.uk/2026/11/physios-for-me-survey-please-share-your-experiences-of-physiotherapy/:
+    resolved_url: https://meassociation.org.uk/2026/11/physios-for-me-survey-please-share-your-experiences-of-physiotherapy/
+    reason: no-endpoint
+    checked_at: '2026-12-06T03:48:03+00:00'
+  https://www.throughthefibrofog.com/hemp-seed-dressing/:
+    resolved_url: https://www.throughthefibrofog.com/hemp-seed-dressing/
+    reason: no-endpoint
+    checked_at: '2026-12-06T03:48:03+00:00'
+  https://blog.avas.space/the-accommodations-competition/:
+    resolved_url: https://blog.avas.space/the-accommodations-competition/
+    reason: no-endpoint
+    checked_at: '2026-12-06T03:48:03+00:00'
+  https://www.youtube.com/watch?v=8w2uChy8-IU:
+    resolved_url: https://www.youtube.com/watch?v=8w2uChy8-IU
+    reason: no-endpoint
+    checked_at: '2026-12-06T03:48:03+00:00'
