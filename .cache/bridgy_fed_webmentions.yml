@@ -7894,7 +7894,21 @@ posts:
       updated_at: '2026-12-06T03:47:49+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2026-12-06T03:47:49+00:00'
+      verified_targets:
+      - ap
+      - bsky
+      verified_at: '2026-12-07T14:59:18+00:00'
+  playing-with-dolls-332bdbfff7:
+    source_url: https://nuchronic.uk/item/playing-with-dolls-332bdbfff7/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-12-07T14:59:18+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-12-07T14:59:18+00:00'
       verified_targets:
       - ap
