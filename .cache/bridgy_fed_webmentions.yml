@@ -7950,10 +7950,12 @@ posts:
       updated_at: '2026-12-09T02:26:07+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2026-12-09T02:26:08+00:00'
       verified_targets:
       - ap
+      - bsky
+      verified_at: '2026-12-09T16:17:56+00:00'
   harvards-mind-body-intervention-for-long-covid-ee3d835a3f:
     source_url: https://nuchronic.uk/item/harvards-mind-body-intervention-for-long-covid-ee3d835a3f/
     bridgy:
@@ -7962,7 +7964,33 @@ posts:
       updated_at: '2026-12-09T02:26:08+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2026-12-09T02:26:09+00:00'
+      verified_targets:
+      - ap
+      - bsky
+      verified_at: '2026-12-09T16:17:55+00:00'
+  my-tech-and-desk-setup-for-2026-going-into-2027-bf0e2cae7b:
+    source_url: https://nuchronic.uk/item/my-tech-and-desk-setup-for-2026-going-into-2027-bf0e2cae7b/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-12-09T16:17:51+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-12-09T16:17:51+00:00'
+      verified_targets:
+      - ap
+  new-information-and-guidance-published-on-anaesthetics-and-me-cfs-e65d3fcf82:
+    source_url: https://nuchronic.uk/item/new-information-and-guidance-published-on-anaesthetics-and-me-cfs-e65d3fcf82/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-12-09T16:17:52+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-12-09T16:17:53+00:00'
       verified_targets:
       - ap
