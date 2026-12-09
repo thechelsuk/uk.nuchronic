@@ -7936,7 +7936,33 @@ posts:
       updated_at: '2026-12-08T16:29:17+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2026-12-08T16:29:17+00:00'
+      verified_targets:
+      - ap
+      - bsky
+      verified_at: '2026-12-09T02:26:09+00:00'
+  covid-19-is-triggering-and-exacerbating-mcas-a-chronic-illness-that-makes-people-cbb2201545:
+    source_url: https://nuchronic.uk/item/covid-19-is-triggering-and-exacerbating-mcas-a-chronic-illness-that-makes-people-cbb2201545/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-12-09T02:26:07+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-12-09T02:26:08+00:00'
+      verified_targets:
+      - ap
+  harvards-mind-body-intervention-for-long-covid-ee3d835a3f:
+    source_url: https://nuchronic.uk/item/harvards-mind-body-intervention-for-long-covid-ee3d835a3f/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-12-09T02:26:08+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-12-09T02:26:09+00:00'
       verified_targets:
       - ap
