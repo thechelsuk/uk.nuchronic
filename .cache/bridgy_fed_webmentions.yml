@@ -7978,10 +7978,12 @@ posts:
       updated_at: '2026-12-09T16:17:51+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2026-12-09T16:17:51+00:00'
       verified_targets:
       - ap
+      - bsky
+      verified_at: '2026-12-10T23:56:32+00:00'
   new-information-and-guidance-published-on-anaesthetics-and-me-cfs-e65d3fcf82:
     source_url: https://nuchronic.uk/item/new-information-and-guidance-published-on-anaesthetics-and-me-cfs-e65d3fcf82/
     bridgy:
@@ -7990,7 +7992,45 @@ posts:
       updated_at: '2026-12-09T16:17:52+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2026-12-09T16:17:53+00:00'
+      verified_targets:
+      - ap
+      - bsky
+      verified_at: '2026-12-10T23:56:31+00:00'
+  glimmers-of-hope-a-long-covid-me-cfs-clinical-trials-update-84fbf515e9:
+    source_url: https://nuchronic.uk/item/glimmers-of-hope-a-long-covid-me-cfs-clinical-trials-update-84fbf515e9/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-12-10T23:56:27+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-12-10T23:56:27+00:00'
+      verified_targets:
+      - ap
+  potato-leek-and-kale-soup-25efb6e26c:
+    source_url: https://nuchronic.uk/item/potato-leek-and-kale-soup-25efb6e26c/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-12-10T23:56:29+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-12-10T23:56:29+00:00'
+      verified_targets:
+      - ap
+  rating-every-free-trial-expansion-in-ffxiv-40a7feb00b:
+    source_url: https://nuchronic.uk/item/rating-every-free-trial-expansion-in-ffxiv-40a7feb00b/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-12-10T23:56:30+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-12-10T23:56:30+00:00'
       verified_targets:
       - ap
