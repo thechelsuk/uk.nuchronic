@@ -8006,10 +8006,12 @@ posts:
       updated_at: '2026-12-10T23:56:27+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2026-12-10T23:56:27+00:00'
       verified_targets:
       - ap
+      - bsky
+      verified_at: '2026-12-12T07:34:21+00:00'
   potato-leek-and-kale-soup-25efb6e26c:
     source_url: https://nuchronic.uk/item/potato-leek-and-kale-soup-25efb6e26c/
     bridgy:
@@ -8018,10 +8020,12 @@ posts:
       updated_at: '2026-12-10T23:56:29+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2026-12-10T23:56:29+00:00'
       verified_targets:
       - ap
+      - bsky
+      verified_at: '2026-12-12T07:34:21+00:00'
   rating-every-free-trial-expansion-in-ffxiv-40a7feb00b:
     source_url: https://nuchronic.uk/item/rating-every-free-trial-expansion-in-ffxiv-40a7feb00b/
     bridgy:
@@ -8030,7 +8034,69 @@ posts:
       updated_at: '2026-12-10T23:56:30+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2026-12-10T23:56:30+00:00'
+      verified_targets:
+      - ap
+      - bsky
+      verified_at: '2026-12-12T07:34:20+00:00'
+  nih-acknowledge-you-neglected-me-for-decades-now-fund-it-e4bfd8f57a:
+    source_url: https://nuchronic.uk/item/nih-acknowledge-you-neglected-me-for-decades-now-fund-it-e4bfd8f57a/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-12-12T07:34:13+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-12-12T07:34:13+00:00'
+      verified_targets:
+      - ap
+  some-things-ive-read-or-seen-recently-bbc-on-belief-coding-new-doc-from-anil-van-ca85c7f31b:
+    source_url: https://nuchronic.uk/item/some-things-ive-read-or-seen-recently-bbc-on-belief-coding-new-doc-from-anil-van-ca85c7f31b/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-12-12T07:34:15+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-12-12T07:34:15+00:00'
+      verified_targets:
+      - ap
+  trial-by-error-some-things-ive-read-or-seen-recently-bbc-on-belief-coding-new-do-ca85c7f31b:
+    source_url: https://nuchronic.uk/item/trial-by-error-some-things-ive-read-or-seen-recently-bbc-on-belief-coding-new-do-ca85c7f31b/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-12-12T07:34:16+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-12-12T07:34:16+00:00'
+      verified_targets:
+      - ap
+  you-dont-have-to-erase-the-past-to-heal-af754d928f:
+    source_url: https://nuchronic.uk/item/you-dont-have-to-erase-the-past-to-heal-af754d928f/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-12-12T07:34:17+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-12-12T07:34:17+00:00'
+      verified_targets:
+      - ap
+  parkinsons-and-trauma-part-3-healing-trauma-may-help-parkinsons-disease-926ce3473b:
+    source_url: https://nuchronic.uk/item/parkinsons-and-trauma-part-3-healing-trauma-may-help-parkinsons-disease-926ce3473b/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-12-12T07:34:19+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-12-12T07:34:19+00:00'
       verified_targets:
       - ap
