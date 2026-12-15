@@ -8132,7 +8132,77 @@ posts:
       updated_at: '2026-12-14T04:19:11+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2026-12-14T04:19:11+00:00'
       verified_targets:
       - ap
+      - bsky
+      verified_at: '2026-12-15T16:38:11+00:00'
+  10-simple-joys-to-get-you-through-your-chronically-ill-christmas-25cd6e5d88:
+    source_url: https://nuchronic.uk/item/10-simple-joys-to-get-you-through-your-chronically-ill-christmas-25cd6e5d88/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-12-15T16:38:03+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-12-15T16:38:03+00:00'
+      verified_targets:
+      - ap
+  caffeine-and-chronic-fatigue-08c921f0b5:
+    source_url: https://nuchronic.uk/item/caffeine-and-chronic-fatigue-08c921f0b5/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-12-15T16:38:05+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-12-15T16:38:05+00:00'
+      verified_targets:
+      - ap
+  some-people-with-long-covid-have-compressed-veins-8cbce1d6b7:
+    source_url: https://nuchronic.uk/item/some-people-with-long-covid-have-compressed-veins-8cbce1d6b7/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-12-15T16:38:06+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-12-15T16:38:07+00:00'
+      verified_targets:
+      - ap
+  top-15-low-histamine-recipes-of-2026-acdeca23e6:
+    source_url: https://nuchronic.uk/item/top-15-low-histamine-recipes-of-2026-acdeca23e6/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-12-15T16:38:09+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-12-15T16:38:09+00:00'
+      verified_targets:
+      - ap
+  the-guts-to-speak-up-today-shows-chloe-melas-on-living-with-ibd-and-empowering-t-f5f215d1db:
+    source_url: https://nuchronic.uk/item/the-guts-to-speak-up-today-shows-chloe-melas-on-living-with-ibd-and-empowering-t-f5f215d1db/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      verified_targets:
+      - ap
+      - bsky
+      verified_at: '2026-12-15T16:38:10+00:00'
+      status: success
+  bbc-radio-sussex-face-me-campaign-5456ee02a0:
+    source_url: https://nuchronic.uk/item/bbc-radio-sussex-face-me-campaign-5456ee02a0/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      verified_targets:
+      - ap
+      - bsky
+      verified_at: '2026-12-15T16:38:10+00:00'
+      status: success
