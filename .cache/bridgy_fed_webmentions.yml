@@ -8146,10 +8146,12 @@ posts:
       updated_at: '2026-12-15T16:38:03+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2026-12-15T16:38:03+00:00'
       verified_targets:
       - ap
+      - bsky
+      verified_at: '2026-12-16T07:58:02+00:00'
   caffeine-and-chronic-fatigue-08c921f0b5:
     source_url: https://nuchronic.uk/item/caffeine-and-chronic-fatigue-08c921f0b5/
     bridgy:
@@ -8158,10 +8160,12 @@ posts:
       updated_at: '2026-12-15T16:38:05+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2026-12-15T16:38:05+00:00'
       verified_targets:
       - ap
+      - bsky
+      verified_at: '2026-12-16T07:58:02+00:00'
   some-people-with-long-covid-have-compressed-veins-8cbce1d6b7:
     source_url: https://nuchronic.uk/item/some-people-with-long-covid-have-compressed-veins-8cbce1d6b7/
     bridgy:
@@ -8170,10 +8174,12 @@ posts:
       updated_at: '2026-12-15T16:38:06+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2026-12-15T16:38:07+00:00'
       verified_targets:
       - ap
+      - bsky
+      verified_at: '2026-12-16T07:58:01+00:00'
   top-15-low-histamine-recipes-of-2026-acdeca23e6:
     source_url: https://nuchronic.uk/item/top-15-low-histamine-recipes-of-2026-acdeca23e6/
     bridgy:
@@ -8182,10 +8188,12 @@ posts:
       updated_at: '2026-12-15T16:38:09+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2026-12-15T16:38:09+00:00'
       verified_targets:
       - ap
+      - bsky
+      verified_at: '2026-12-16T07:58:01+00:00'
   the-guts-to-speak-up-today-shows-chloe-melas-on-living-with-ibd-and-empowering-t-f5f215d1db:
     source_url: https://nuchronic.uk/item/the-guts-to-speak-up-today-shows-chloe-melas-on-living-with-ibd-and-empowering-t-f5f215d1db/
     bridgy:
@@ -8206,3 +8214,27 @@ posts:
       - bsky
       verified_at: '2026-12-15T16:38:10+00:00'
       status: success
+  is-it-better-to-get-vaccinated-or-not-eight-questions-to-ask-before-you-decide-d008d3984f:
+    source_url: https://nuchronic.uk/item/is-it-better-to-get-vaccinated-or-not-eight-questions-to-ask-before-you-decide-d008d3984f/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-12-16T07:57:59+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-12-16T07:57:59+00:00'
+      verified_targets:
+      - ap
+  evidence-for-an-autoimmune-origin-of-fibromyalgia-grows-0fa0fd13d3:
+    source_url: https://nuchronic.uk/item/evidence-for-an-autoimmune-origin-of-fibromyalgia-grows-0fa0fd13d3/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-12-16T07:58:00+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-12-16T07:58:01+00:00'
+      verified_targets:
+      - ap
