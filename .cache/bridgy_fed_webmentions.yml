@@ -8222,10 +8222,12 @@ posts:
       updated_at: '2026-12-16T07:57:59+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2026-12-16T07:57:59+00:00'
       verified_targets:
       - ap
+      - bsky
+      verified_at: '2026-12-16T18:48:56+00:00'
   evidence-for-an-autoimmune-origin-of-fibromyalgia-grows-0fa0fd13d3:
     source_url: https://nuchronic.uk/item/evidence-for-an-autoimmune-origin-of-fibromyalgia-grows-0fa0fd13d3/
     bridgy:
@@ -8234,7 +8236,57 @@ posts:
       updated_at: '2026-12-16T07:58:00+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2026-12-16T07:58:01+00:00'
+      verified_targets:
+      - ap
+      - bsky
+      verified_at: '2026-12-16T18:48:55+00:00'
+  in-2-hours-the-interview-with-dr-mickel-df85a4f590:
+    source_url: https://nuchronic.uk/item/in-2-hours-the-interview-with-dr-mickel-df85a4f590/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-12-16T18:48:52+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-12-16T18:48:53+00:00'
+      verified_targets:
+      - ap
+  news-2026-dec-13-8e10b237f0:
+    source_url: https://nuchronic.uk/item/news-2026-dec-13-8e10b237f0/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-12-16T18:48:53+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-12-16T18:48:53+00:00'
+      verified_targets:
+      - ap
+  itv-granada-reports-severe-me-cfs-5adef64f18:
+    source_url: https://nuchronic.uk/item/itv-granada-reports-severe-me-cfs-5adef64f18/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-12-16T18:48:54+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-12-16T18:48:54+00:00'
+      verified_targets:
+      - ap
+  trial-by-error-australias-burden-of-disease-report-professor-racaniellos-cameo-i-2fa74bb76a:
+    source_url: https://nuchronic.uk/item/trial-by-error-australias-burden-of-disease-report-professor-racaniellos-cameo-i-2fa74bb76a/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-12-16T18:48:55+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-12-16T18:48:55+00:00'
       verified_targets:
       - ap
