@@ -8304,7 +8304,33 @@ posts:
       updated_at: '2026-12-17T00:52:03+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2026-12-17T00:52:03+00:00'
+      verified_targets:
+      - ap
+      - bsky
+      verified_at: '2026-12-17T14:07:45+00:00'
+  amsterdam-marathon-2027-2f4d871785:
+    source_url: https://nuchronic.uk/item/amsterdam-marathon-2027-2f4d871785/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-12-17T14:07:41+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-12-17T14:07:41+00:00'
+      verified_targets:
+      - ap
+  drawing-the-line-668719bec1:
+    source_url: https://nuchronic.uk/item/drawing-the-line-668719bec1/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-12-17T14:07:43+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-12-17T14:07:43+00:00'
       verified_targets:
       - ap
