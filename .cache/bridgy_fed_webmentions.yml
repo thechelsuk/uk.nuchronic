@@ -8318,10 +8318,12 @@ posts:
       updated_at: '2026-12-17T14:07:41+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2026-12-17T14:07:41+00:00'
       verified_targets:
       - ap
+      - bsky
+      verified_at: '2026-12-17T18:58:11+00:00'
   drawing-the-line-668719bec1:
     source_url: https://nuchronic.uk/item/drawing-the-line-668719bec1/
     bridgy:
@@ -8330,7 +8332,21 @@ posts:
       updated_at: '2026-12-17T14:07:43+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2026-12-17T14:07:43+00:00'
+      verified_targets:
+      - ap
+      - bsky
+      verified_at: '2026-12-17T18:58:10+00:00'
+  great-north-swim-june-11-13th-2027-4e586f250c:
+    source_url: https://nuchronic.uk/item/great-north-swim-june-11-13th-2027-4e586f250c/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-12-17T18:58:09+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-12-17T18:58:09+00:00'
       verified_targets:
       - ap
