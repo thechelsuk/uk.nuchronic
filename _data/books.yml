@@ -1,0 +1,37 @@
+# Nuchronic paperback journals on Amazon (KDP), shown on /books, each book's page and /printables.
+# Amazon links are built in _includes/amazon-url.html; set amazon.tag in _config.yml to add the Associates tag.
+# printable: the "Printable PDF" link (Gumroad or Etsy) for the A4 and US Letter version. Empty hides the button.
+# price: empty hides the price and the Offer in the structured data.
+- id: pots-journal
+  title: "POTS Symptom Journal"
+  url: /books/pots-journal
+  asin: "B0HWL9BFH3"
+  printable: "https://shop.thechels.uk/l/pots-symptom-journal"
+  author: "Nuchronic App"
+  pages: 48
+  summary: "Two weeks of lying and standing heart rate, fluids and salt, and a trigger tracker, at the front. Then the four Nuchronic printables: the 2027 symptom and energy tracker, the appointment and medication pack, the crash plan and the pacing diary."
+  details: "48 pages · Paperback"
+  price: "8.49"
+  image: /assets/printables/nuchronic-pots-journal.jpg
+- id: fibromyalgia-journal
+  title: "Fibromyalgia Symptom Journal"
+  url: /books/fibromyalgia-journal
+  asin: "B0HWLF5W4Z"
+  printable: "https://shop.thechels.uk/l/fibromyalgia-symptom-journal"
+  author: "Nuchronic App"
+  pages: 48
+  summary: "A front and back pain map to shade, and two weeks of sleep quality, pain, fatigue and flare triggers, at the front. Then the four Nuchronic printables: the 2027 symptom and energy tracker, the appointment and medication pack, the crash plan and the pacing diary."
+  details: "48 pages · Paperback"
+  price: "8.49"
+  image: /assets/printables/nuchronic-fibromyalgia-journal.jpg
+- id: energy-symptom-journal
+  title: "Energy & Symptom Journal"
+  url: /books/energy-symptom-journal
+  asin: "B0HVJT6NRQ"
+  printable: "https://shop.thechels.uk/l/nuchronic-bundle"
+  author: "Nuchronic App"
+  pages: 46
+  summary: "The four Nuchronic printables in one book: the 2027 symptom and energy tracker, the appointment and medication pack, the crash plan and the hour-by-hour pacing diary. For ME/CFS, long COVID and other chronic illnesses."
+  details: "46 pages · Paperback"
+  price: ""
+  image: /assets/printables/nuchronic-energy-symptom-journal.jpg

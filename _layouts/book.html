@@ -1,0 +1,24 @@
+---
+layout: default
+---
+{%- comment -%} A page for one paperback: front matter book (an id in _data/books.yml), title, heading, description. {%- endcomment -%}
+{% assign b = site.data.books | where: "id", page.book | first %}
+<article class="entry-card book">
+    <p class="entry-kicker"><a href="{{ '/books' | relative_url }}">Nuchronic books</a></p>
+    <h1 class="entry-title">{{ page.heading | default: page.title }}</h1>
+    <div class="entry-body">
+        <img class="book-card" src="{{ b.image | relative_url }}" alt="The Nuchronic {{ b.title }}, a paperback, shown on its cover card" width="900" height="720">
+        <p class="printable-meta">{{ b.details }}{% if b.price and b.price != "" %} <span class="meta-separator">·</span> £{{ b.price }}{% endif %}</p>
+        {% include book-buttons.html book=b %}
+        {{ content }}
+        {% include book-buttons.html book=b %}
+        {% include amazon-disclosure.html %}
+        {% assign others = site.data.books | where_exp: "o", "o.id != b.id" %}
+        {% if others.size > 0 %}
+        <h2>More Nuchronic journals</h2>
+        <ul>
+            {% for o in others %}<li><a href="{{ o.url | relative_url }}">{{ o.title }}</a></li>{% endfor %}
+        </ul>
+        {% endif %}
+    </div>
+</article>

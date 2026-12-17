@@ -1,0 +1,2 @@
+{%- comment -%} Amazon UK address for a book: include amazon-url.html asin=book.asin. Adds the Associates tag when amazon.tag is set in _config.yml. {%- endcomment -%}
+{{ site.amazon.store }}/dp/{{ include.asin }}{% if site.amazon.tag and site.amazon.tag != "" %}?tag={{ site.amazon.tag }}{% endif %}

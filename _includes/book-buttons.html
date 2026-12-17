@@ -1,0 +1,7 @@
+{%- comment -%} Buy buttons for one book: include book-buttons.html book=b {%- endcomment -%}
+{%- assign b = include.book -%}
+{%- capture amazon -%}{% include amazon-url.html asin=b.asin %}{%- endcapture -%}
+<p class="printable-buy">
+  <a class="printable-button" href="{{ amazon | strip }}"{% if site.amazon.tag and site.amazon.tag != "" %} rel="sponsored"{% endif %}>Paperback on Amazon</a>
+  {% if b.printable and b.printable != "" %}<a class="printable-button secondary" href="{{ b.printable }}">Printable PDF</a>{% endif %}
+</p>

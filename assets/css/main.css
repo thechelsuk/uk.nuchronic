@@ -866,3 +866,22 @@ pre code {
     margin-top: 1px;
   }
 }
+
+/* Book pages (_layouts/book.html) and the Amazon Associates disclosure */
+.book-card {
+  display: block;
+  width: 100%;
+  max-width: 560px;
+  height: auto;
+  border-radius: 10px;
+  margin: 0 0 16px;
+}
+
+.book .printable-buy {
+  margin: 0 0 24px;
+}
+
+.amazon-disclosure {
+  font-size: 0.85rem;
+  color: var(--text-faint);
+}

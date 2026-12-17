@@ -6,7 +6,7 @@
         <div class="story-rank">Ad.</div>
         <div class="story-body">
             <h2 class="story-title">
-                <a href="{{ offer.link }}" rel="sponsored nofollow">{{offer.title}}</a>
+                <a href="{% if offer.link contains '://' %}{{ offer.link }}{% else %}{{ offer.link | relative_url }}{% endif %}"{% if offer.link contains '://' %} rel="sponsored nofollow"{% endif %}>{{offer.title}}</a>
             </h2>
             <p class="story-meta">{% if offer.meta %}{{ offer.meta }}{% else %}Sponsored <span class="meta-separator">·</span> T&Cs apply{% endif %}</p>
         </div>

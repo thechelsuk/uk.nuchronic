@@ -6,6 +6,7 @@
 {%- endif -%}
 
 {%- assign page_title = page.title | default: site.title -%}
+{%- assign share_image = page.image | default: '/assets/social/og-image.png' -%}
 
 {%- assign page_number = 1 -%}
 {%- if paginator and paginator.page -%}
@@ -73,6 +74,7 @@
 }
 </script>
 {% endif %}
+{% if page.book %}{% include book-schema.html %}{% endif %}
 <link rel="manifest" href="{{ '/assets/icons/manifest.webmanifest' | relative_url }}">
 <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="32x32">
 <link rel="icon" href="{{ '/assets/icons/icon.svg' | relative_url }}" type="image/svg+xml">
@@ -91,7 +93,7 @@
 <!-- Google / Search Engine Tags -->
 <meta itemprop="name" content="{{ page.title }}" />
 <meta itemprop="description" content="{{ page_description | escape }}" />
-<meta itemprop="image" content="{{ '/assets/social/og-image.png' | absolute_url }}" />
+<meta itemprop="image" content="{{ share_image | absolute_url }}" />
 
 <!-- OG-->
 <meta property="og:site_name" content="{{ site.title | escape }}">
@@ -99,15 +101,15 @@
 <meta property="og:description" content="{{ page_description | escape }}">
 <meta property="og:type" content="{%- if page.layout == 'post' -%}article{%- else -%}website{%- endif -%}">
 <meta property="og:url" content="{{ self_url }}">
-<meta property="og:image" content="{{ '/assets/social/og-image.png' | absolute_url }}">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<meta property="og:image" content="{{ share_image | absolute_url }}">
+<meta property="og:image:width" content="{% if page.image %}900{% else %}1200{% endif %}">
+<meta property="og:image:height" content="{% if page.image %}720{% else %}630{% endif %}">
 
 <!-- twitter -->
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="{{page.title}}" />
 <meta name="twitter:description" content="{{ page_description | escape }}" />
-<meta name="twitter:image" content="{{ '/assets/social/og-image.png' | absolute_url }}" />
+<meta name="twitter:image" content="{{ share_image | absolute_url }}" />
 
 
 {%- if page.layout == 'post' -%}

@@ -1,0 +1,23 @@
+{%- assign b = site.data.books | where: "id", page.book | first -%}
+{%- capture amazon -%}{% include amazon-url.html asin=b.asin %}{%- endcapture -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "name": {{ b.title | prepend: "Nuchronic " | jsonify }},
+  "author": { "@type": "Organization", "name": {{ b.author | jsonify }}, "url": {{ '/' | absolute_url | jsonify }} },
+  "bookFormat": "https://schema.org/Paperback",
+  "numberOfPages": {{ b.pages }},
+  "inLanguage": "en-GB",
+  "image": {{ b.image | absolute_url | jsonify }},
+  "url": {{ page.url | absolute_url | jsonify }},
+  "description": {{ page.description | jsonify }}{% if b.price and b.price != "" %},
+  "offers": {
+    "@type": "Offer",
+    "price": {{ b.price | jsonify }},
+    "priceCurrency": "GBP",
+    "availability": "https://schema.org/InStock",
+    "url": {{ amazon | strip | jsonify }}
+  }{% endif %}
+}
+</script>

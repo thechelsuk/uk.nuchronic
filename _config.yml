@@ -41,10 +41,17 @@ header_nav:
       url: /about
     - label: Printables
       url: /printables
+    - label: Books
+      url: /books
     - label: App
       url: /app
     - label: Submit
       url: https://github.com/thechelsuk/uk.nuchronic/issues/new?template=feed-submission.yml
+# Amazon links for the books (_data/books.yml). Set tag to an Amazon Associates tag, such as thechelsuk0f-21, to add
+# it to every Amazon link and show the Associates disclosure on the book pages. Empty: plain links, no disclosure.
+amazon:
+  store: "https://www.amazon.co.uk"
+  tag: "thechelsuk0f-21"
 footer_nav:
   copyright: Nuchronic
   notice: The Chronically Ill Webring
@@ -58,6 +65,8 @@ footer_nav:
           url: "/app"
         - label: Printables
           url: "/printables"
+        - label: Books
+          url: "/books"
         - label: Feedback
           url: "https://github.com/thechelsuk/uk.nuchronic/issues/new/choose"
     - title: Follow

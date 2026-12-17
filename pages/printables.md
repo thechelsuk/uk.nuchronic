@@ -11,8 +11,14 @@ Each one is an instant PDF download in A4 and US Letter. Buy on Gumroad or Etsy,
 
 {% include printables.html %}
 
+## Paperback journals
+
+Prefer a bound book? These [paperback journals]({{ '/books' | relative_url }}) have all four printables inside, and the condition journals add a log for your condition at the front. They're printed and posted by Amazon.
+
+{% include printables.html items=site.data.books %}
+
 ## Good to know
 
 - **Not medical advice.** These are records to support your care. Talk to your GP or specialist service about your symptoms, pacing and treatment.
-- **Print as often as you like** for your own use. Please don't share or resell the files.
+- **Print the PDFs as often as you like** for your own use. Please don't share or resell the files.
 - **Buying one helps keep Nuchronic free** for everyone.
