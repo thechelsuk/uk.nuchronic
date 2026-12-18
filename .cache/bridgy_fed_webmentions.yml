@@ -8360,10 +8360,12 @@ posts:
       updated_at: '2026-12-18T11:08:39+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2026-12-18T11:08:39+00:00'
       verified_targets:
       - ap
+      - bsky
+      verified_at: '2026-12-18T14:52:33+00:00'
   the-price-of-being-disabled-when-accessibility-becomes-a-financial-barrier-967b186d6d:
     source_url: https://nuchronic.uk/item/the-price-of-being-disabled-when-accessibility-becomes-a-financial-barrier-967b186d6d/
     bridgy:
@@ -8372,7 +8374,33 @@ posts:
       updated_at: '2026-12-18T11:08:40+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2026-12-18T11:08:41+00:00'
+      verified_targets:
+      - ap
+      - bsky
+      verified_at: '2026-12-18T14:52:33+00:00'
+  long-covid-is-everywhere-why-isnt-it-on-tv-6de1b8d11d:
+    source_url: https://nuchronic.uk/item/long-covid-is-everywhere-why-isnt-it-on-tv-6de1b8d11d/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-12-18T14:52:29+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-12-18T14:52:29+00:00'
+      verified_targets:
+      - ap
+  trial-by-error-olympian-beth-dobbins-campaign-gains-momentum-a0eb4f40ac:
+    source_url: https://nuchronic.uk/item/trial-by-error-olympian-beth-dobbins-campaign-gains-momentum-a0eb4f40ac/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-12-18T14:52:32+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-12-18T14:52:32+00:00'
       verified_targets:
       - ap
