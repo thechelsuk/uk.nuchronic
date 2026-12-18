@@ -8352,3 +8352,27 @@ posts:
       - ap
       - bsky
       verified_at: '2026-12-17T19:43:18+00:00'
+  hepatitis-b-vaccination-and-me-cfs-recent-legal-case-and-conclusion-4f82f916ff:
+    source_url: https://nuchronic.uk/item/hepatitis-b-vaccination-and-me-cfs-recent-legal-case-and-conclusion-4f82f916ff/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-12-18T11:08:39+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-12-18T11:08:39+00:00'
+      verified_targets:
+      - ap
+  the-price-of-being-disabled-when-accessibility-becomes-a-financial-barrier-967b186d6d:
+    source_url: https://nuchronic.uk/item/the-price-of-being-disabled-when-accessibility-becomes-a-financial-barrier-967b186d6d/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-12-18T11:08:40+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-12-18T11:08:41+00:00'
+      verified_targets:
+      - ap
