@@ -1856,74 +1856,6 @@ targets:
     resolved_url: https://thesicktimes.org/2026/12/11/nih-acknowledge-you-neglected-me-for-decades-now-fund-it/
     reason: no-endpoint
     checked_at: '2026-12-17T14:07:50+00:00'
-  https://meassociation.org.uk/2026/12/hepatitis-b-vaccination-and-me-cfs-recent-legal-case-and-conclusion/:
-    resolved_url: https://meassociation.org.uk/2026/12/hepatitis-b-vaccination-and-me-cfs-recent-legal-case-and-conclusion/
-    reason: no-endpoint
-    checked_at: '2026-12-18T11:08:40+00:00'
-  https://alishawhittam.com/cost-of-being-disabled/:
-    resolved_url: https://alishawhittam.com/cost-of-being-disabled/
-    reason: no-endpoint
-    checked_at: '2026-12-18T11:08:42+00:00'
-  https://meassociation.org.uk/2026/12/great-north-swim-june-11-13th-2027/:
-    resolved_url: https://meassociation.org.uk/2026/12/great-north-swim-june-11-13th-2027/
-    reason: no-endpoint
-    checked_at: '2026-12-18T11:08:43+00:00'
-  https://blog.avas.space/drawing-the-line/:
-    resolved_url: https://blog.avas.space/drawing-the-line/
-    reason: no-endpoint
-    checked_at: '2026-12-18T11:08:43+00:00'
-  https://meassociation.org.uk/2026/12/amsterdam-marathon-2027/:
-    resolved_url: https://meassociation.org.uk/2026/12/amsterdam-marathon-2027/
-    reason: no-endpoint
-    checked_at: '2026-12-18T11:08:45+00:00'
-  ? https://virology.ws/2026/12/16/trial-by-error-australias-burden-of-disease-report-professor-racaniellos-cameo-in-hit-documentary-you-can-see-everything/
-  : resolved_url: https://virology.ws/2026/12/16/trial-by-error-australias-burden-of-disease-report-professor-racaniellos-cameo-in-hit-documentary-you-can-see-everything/
-    reason: no-endpoint
-    checked_at: '2026-12-18T11:08:45+00:00'
-  https://www.youtube.com/watch?v=lUGMcgnh9xk:
-    resolved_url: https://www.youtube.com/watch?v=lUGMcgnh9xk
-    reason: no-endpoint
-    checked_at: '2026-12-18T11:08:45+00:00'
-  https://www.healthrising.org/blog/2026/12/15/autoimmune-origin-fibromyalgia/:
-    resolved_url: https://www.healthrising.org/blog/2026/12/15/autoimmune-origin-fibromyalgia/
-    reason: no-endpoint
-    checked_at: '2026-12-18T11:08:45+00:00'
-  ? https://trialbyerror.org/2026/12/16/australias-burden-of-disease-report-professor-racaniellos-cameo-in-hit-documentary-you-can-see-everything/
-  : resolved_url: https://trialbyerror.org/2026/12/16/australias-burden-of-disease-report-professor-racaniellos-cameo-in-hit-documentary-you-can-see-everything/
-    reason: no-endpoint
-    checked_at: '2026-12-18T11:08:46+00:00'
-  https://www.throughthefibrofog.com/top-15-low-histamine-recipes-of-2026/:
-    resolved_url: https://www.throughthefibrofog.com/top-15-low-histamine-recipes-of-2026/
-    reason: no-endpoint
-    checked_at: '2026-12-18T11:08:46+00:00'
-  https://thesicktimes.org/2026/12/15/some-people-with-long-covid-have-compressed-veins/:
-    resolved_url: https://thesicktimes.org/2026/12/15/some-people-with-long-covid-have-compressed-veins/
-    reason: no-endpoint
-    checked_at: '2026-12-18T11:08:46+00:00'
-  https://www.eleanorsteinmd.ca/blog/vaccinated:
-    resolved_url: https://www.eleanorsteinmd.ca/blog/vaccinated
-    reason: no-endpoint
-    checked_at: '2026-12-18T11:08:47+00:00'
-  https://blog.avas.space/caffeine-fatigue/:
-    resolved_url: https://blog.avas.space/caffeine-fatigue/
-    reason: no-endpoint
-    checked_at: '2026-12-18T11:08:47+00:00'
-  https://invisiblyme.com/10simplejoys-christmas/:
-    resolved_url: https://invisiblyme.com/10simplejoys-christmas/
-    reason: no-endpoint
-    checked_at: '2026-12-18T11:08:48+00:00'
-  ? https://lightscameracrohns.com/2026/12/14/the-guts-to-speak-up-today-shows-chloe-melas-on-living-with-ibd-and-empowering-the-next-generation/
-  : resolved_url: https://lightscameracrohns.com/2026/12/14/the-guts-to-speak-up-today-shows-chloe-melas-on-living-with-ibd-and-empowering-the-next-generation/
-    reason: no-endpoint
-    checked_at: '2026-12-18T11:08:48+00:00'
-  https://www.youtube.com/watch?v=UTSIbNm0l3A:
-    resolved_url: https://www.youtube.com/watch?v=UTSIbNm0l3A
-    reason: no-endpoint
-    checked_at: '2026-12-18T11:08:48+00:00'
-  https://blog.avas.space/software-moral-contract-reply/:
-    resolved_url: https://blog.avas.space/software-moral-contract-reply/
-    reason: no-endpoint
-    checked_at: '2026-12-18T11:08:49+00:00'
   https://colleensteckelmeiccinfo.substack.com/p/news-2026-dec-13:
     resolved_url: https://colleensteckelmeiccinfo.substack.com/p/news-2026-dec-13
     reason: discovery-http-403
@@ -1944,3 +1876,75 @@ targets:
     resolved_url: https://virology.ws/2026/12/18/trial-by-error-olympian-beth-dobbins-campaign-gains-momentum/
     reason: no-endpoint
     checked_at: '2026-12-18T14:52:32+00:00'
+  https://blog.avas.space/conjectures-chronic-illness/:
+    resolved_url: https://blog.avas.space/conjectures-chronic-illness/
+    reason: no-endpoint
+    checked_at: '2026-12-18T19:43:29+00:00'
+  https://alishawhittam.com/cost-of-being-disabled/:
+    resolved_url: https://alishawhittam.com/cost-of-being-disabled/
+    reason: no-endpoint
+    checked_at: '2026-12-18T19:43:30+00:00'
+  https://meassociation.org.uk/2026/12/hepatitis-b-vaccination-and-me-cfs-recent-legal-case-and-conclusion/:
+    resolved_url: https://meassociation.org.uk/2026/12/hepatitis-b-vaccination-and-me-cfs-recent-legal-case-and-conclusion/
+    reason: no-endpoint
+    checked_at: '2026-12-18T19:43:31+00:00'
+  https://meassociation.org.uk/2026/12/great-north-swim-june-11-13th-2027/:
+    resolved_url: https://meassociation.org.uk/2026/12/great-north-swim-june-11-13th-2027/
+    reason: no-endpoint
+    checked_at: '2026-12-18T19:43:34+00:00'
+  https://blog.avas.space/drawing-the-line/:
+    resolved_url: https://blog.avas.space/drawing-the-line/
+    reason: no-endpoint
+    checked_at: '2026-12-18T19:43:34+00:00'
+  https://meassociation.org.uk/2026/12/amsterdam-marathon-2027/:
+    resolved_url: https://meassociation.org.uk/2026/12/amsterdam-marathon-2027/
+    reason: no-endpoint
+    checked_at: '2026-12-18T19:43:35+00:00'
+  ? https://virology.ws/2026/12/16/trial-by-error-australias-burden-of-disease-report-professor-racaniellos-cameo-in-hit-documentary-you-can-see-everything/
+  : resolved_url: https://virology.ws/2026/12/16/trial-by-error-australias-burden-of-disease-report-professor-racaniellos-cameo-in-hit-documentary-you-can-see-everything/
+    reason: no-endpoint
+    checked_at: '2026-12-18T19:43:35+00:00'
+  https://www.youtube.com/watch?v=lUGMcgnh9xk:
+    resolved_url: https://www.youtube.com/watch?v=lUGMcgnh9xk
+    reason: no-endpoint
+    checked_at: '2026-12-18T19:43:36+00:00'
+  https://www.healthrising.org/blog/2026/12/15/autoimmune-origin-fibromyalgia/:
+    resolved_url: https://www.healthrising.org/blog/2026/12/15/autoimmune-origin-fibromyalgia/
+    reason: no-endpoint
+    checked_at: '2026-12-18T19:43:36+00:00'
+  ? https://trialbyerror.org/2026/12/16/australias-burden-of-disease-report-professor-racaniellos-cameo-in-hit-documentary-you-can-see-everything/
+  : resolved_url: https://trialbyerror.org/2026/12/16/australias-burden-of-disease-report-professor-racaniellos-cameo-in-hit-documentary-you-can-see-everything/
+    reason: no-endpoint
+    checked_at: '2026-12-18T19:43:36+00:00'
+  https://www.throughthefibrofog.com/top-15-low-histamine-recipes-of-2026/:
+    resolved_url: https://www.throughthefibrofog.com/top-15-low-histamine-recipes-of-2026/
+    reason: no-endpoint
+    checked_at: '2026-12-18T19:43:36+00:00'
+  https://thesicktimes.org/2026/12/15/some-people-with-long-covid-have-compressed-veins/:
+    resolved_url: https://thesicktimes.org/2026/12/15/some-people-with-long-covid-have-compressed-veins/
+    reason: no-endpoint
+    checked_at: '2026-12-18T19:43:36+00:00'
+  https://www.eleanorsteinmd.ca/blog/vaccinated:
+    resolved_url: https://www.eleanorsteinmd.ca/blog/vaccinated
+    reason: no-endpoint
+    checked_at: '2026-12-18T19:43:37+00:00'
+  https://blog.avas.space/caffeine-fatigue/:
+    resolved_url: https://blog.avas.space/caffeine-fatigue/
+    reason: no-endpoint
+    checked_at: '2026-12-18T19:43:37+00:00'
+  https://invisiblyme.com/10simplejoys-christmas/:
+    resolved_url: https://invisiblyme.com/10simplejoys-christmas/
+    reason: no-endpoint
+    checked_at: '2026-12-18T19:43:38+00:00'
+  ? https://lightscameracrohns.com/2026/12/14/the-guts-to-speak-up-today-shows-chloe-melas-on-living-with-ibd-and-empowering-the-next-generation/
+  : resolved_url: https://lightscameracrohns.com/2026/12/14/the-guts-to-speak-up-today-shows-chloe-melas-on-living-with-ibd-and-empowering-the-next-generation/
+    reason: no-endpoint
+    checked_at: '2026-12-18T19:43:38+00:00'
+  https://www.youtube.com/watch?v=UTSIbNm0l3A:
+    resolved_url: https://www.youtube.com/watch?v=UTSIbNm0l3A
+    reason: no-endpoint
+    checked_at: '2026-12-18T19:43:38+00:00'
+  https://blog.avas.space/software-moral-contract-reply/:
+    resolved_url: https://blog.avas.space/software-moral-contract-reply/
+    reason: no-endpoint
+    checked_at: '2026-12-18T19:43:38+00:00'
