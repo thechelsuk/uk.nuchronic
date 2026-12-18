@@ -1868,14 +1868,6 @@ targets:
     resolved_url: https://www.joyfullywellthy.com/2026/12/you-dont-have-to-erase-the-past-to-heal.html
     reason: no-endpoint
     checked_at: '2026-12-18T11:08:52+00:00'
-  https://thesicktimes.org/2026/12/18/long-covid-is-everywhere-why-isnt-it-on-tv/:
-    resolved_url: https://thesicktimes.org/2026/12/18/long-covid-is-everywhere-why-isnt-it-on-tv/
-    reason: no-endpoint
-    checked_at: '2026-12-18T14:52:31+00:00'
-  https://virology.ws/2026/12/18/trial-by-error-olympian-beth-dobbins-campaign-gains-momentum/:
-    resolved_url: https://virology.ws/2026/12/18/trial-by-error-olympian-beth-dobbins-campaign-gains-momentum/
-    reason: no-endpoint
-    checked_at: '2026-12-18T14:52:32+00:00'
   https://blog.avas.space/conjectures-chronic-illness/:
     resolved_url: https://blog.avas.space/conjectures-chronic-illness/
     reason: no-endpoint
@@ -1948,3 +1940,19 @@ targets:
     resolved_url: https://blog.avas.space/software-moral-contract-reply/
     reason: no-endpoint
     checked_at: '2026-12-18T19:43:38+00:00'
+  https://trialbyerror.org/2026/12/18/olympian-beth-dobbins-campaign-gains-momentum/:
+    resolved_url: https://trialbyerror.org/2026/12/18/olympian-beth-dobbins-campaign-gains-momentum/
+    reason: no-endpoint
+    checked_at: '2026-12-18T23:30:50+00:00'
+  https://blog.avas.space/human-rights-privacy/:
+    resolved_url: https://blog.avas.space/human-rights-privacy/
+    reason: no-endpoint
+    checked_at: '2026-12-18T23:30:51+00:00'
+  https://virology.ws/2026/12/18/trial-by-error-olympian-beth-dobbins-campaign-gains-momentum/:
+    resolved_url: https://virology.ws/2026/12/18/trial-by-error-olympian-beth-dobbins-campaign-gains-momentum/
+    reason: no-endpoint
+    checked_at: '2026-12-18T23:30:52+00:00'
+  https://thesicktimes.org/2026/12/18/long-covid-is-everywhere-why-isnt-it-on-tv/:
+    resolved_url: https://thesicktimes.org/2026/12/18/long-covid-is-everywhere-why-isnt-it-on-tv/
+    reason: no-endpoint
+    checked_at: '2026-12-18T23:30:52+00:00'

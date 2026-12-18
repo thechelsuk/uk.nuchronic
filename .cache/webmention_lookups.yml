@@ -2224,10 +2224,6 @@ targets:
     resolved_url: https://thesicktimes.org/2026/12/11/nih-acknowledge-you-neglected-me-for-decades-now-fund-it/
     endpoint: ''
     checked_at: '2026-12-17T14:07:50+00:00'
-  https://fed.brid.gy/:
-    resolved_url: https://fed.brid.gy/
-    endpoint: https://fed.brid.gy/webmention
-    checked_at: '2026-12-18T11:08:39+00:00'
   https://meassociation.org.uk/2026/12/hepatitis-b-vaccination-and-me-cfs-recent-legal-case-and-conclusion/:
     resolved_url: https://meassociation.org.uk/2026/12/hepatitis-b-vaccination-and-me-cfs-recent-legal-case-and-conclusion/
     endpoint: ''
@@ -2307,12 +2303,24 @@ targets:
   https://thesicktimes.org/2026/12/18/long-covid-is-everywhere-why-isnt-it-on-tv/:
     resolved_url: https://thesicktimes.org/2026/12/18/long-covid-is-everywhere-why-isnt-it-on-tv/
     endpoint: ''
-    checked_at: '2026-12-18T14:52:31+00:00'
+    checked_at: '2026-12-18T23:30:52+00:00'
   https://virology.ws/2026/12/18/trial-by-error-olympian-beth-dobbins-campaign-gains-momentum/:
     resolved_url: https://virology.ws/2026/12/18/trial-by-error-olympian-beth-dobbins-campaign-gains-momentum/
     endpoint: ''
-    checked_at: '2026-12-18T14:52:32+00:00'
+    checked_at: '2026-12-18T23:30:52+00:00'
   https://blog.avas.space/conjectures-chronic-illness/:
     resolved_url: https://blog.avas.space/conjectures-chronic-illness/
     endpoint: ''
     checked_at: '2026-12-18T19:43:29+00:00'
+  https://fed.brid.gy/:
+    resolved_url: https://fed.brid.gy/
+    endpoint: https://fed.brid.gy/webmention
+    checked_at: '2026-12-18T23:30:50+00:00'
+  https://trialbyerror.org/2026/12/18/olympian-beth-dobbins-campaign-gains-momentum/:
+    resolved_url: https://trialbyerror.org/2026/12/18/olympian-beth-dobbins-campaign-gains-momentum/
+    endpoint: ''
+    checked_at: '2026-12-18T23:30:50+00:00'
+  https://blog.avas.space/human-rights-privacy/:
+    resolved_url: https://blog.avas.space/human-rights-privacy/
+    endpoint: ''
+    checked_at: '2026-12-18T23:30:51+00:00'
