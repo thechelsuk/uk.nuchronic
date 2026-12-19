@@ -8430,10 +8430,12 @@ posts:
       updated_at: '2026-12-18T23:30:50+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2026-12-18T23:30:50+00:00'
       verified_targets:
       - ap
+      - bsky
+      verified_at: '2026-12-19T19:41:55+00:00'
   your-fundamental-rights-rely-on-privacy-rights-b5f062d5f7:
     source_url: https://nuchronic.uk/item/your-fundamental-rights-rely-on-privacy-rights-b5f062d5f7/
     bridgy:
@@ -8442,7 +8444,21 @@ posts:
       updated_at: '2026-12-18T23:30:51+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2026-12-18T23:30:51+00:00'
+      verified_targets:
+      - ap
+      - bsky
+      verified_at: '2026-12-19T19:41:53+00:00'
+  does-fascial-release-therapy-work-because-it-sure-can-hurt-4m-6ec2a6ca6c:
+    source_url: https://nuchronic.uk/item/does-fascial-release-therapy-work-because-it-sure-can-hurt-4m-6ec2a6ca6c/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-12-19T19:41:53+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-12-19T19:41:53+00:00'
       verified_targets:
       - ap
