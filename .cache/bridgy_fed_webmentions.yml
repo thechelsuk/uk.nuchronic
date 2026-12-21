@@ -8486,7 +8486,21 @@ posts:
       updated_at: '2026-12-21T12:52:56+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2026-12-21T12:52:56+00:00'
+      verified_targets:
+      - ap
+      - bsky
+      verified_at: '2026-12-21T21:38:00+00:00'
+  is-mast-cell-triggered-autoimmunity-driving-fibromyalgia-and-long-covid-ce96a1410f:
+    source_url: https://nuchronic.uk/item/is-mast-cell-triggered-autoimmunity-driving-fibromyalgia-and-long-covid-ce96a1410f/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-12-21T21:38:00+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-12-21T21:38:00+00:00'
       verified_targets:
       - ap
