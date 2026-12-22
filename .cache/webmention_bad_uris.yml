@@ -1972,3 +1972,7 @@ targets:
     resolved_url: https://thesicktimes.org/2026/12/15/some-people-with-long-covid-have-compressed-veins/
     reason: no-endpoint
     checked_at: '2026-12-21T21:38:07+00:00'
+  https://blog.avas.space/reply-notice-eachother/:
+    resolved_url: https://blog.avas.space/reply-notice-eachother/
+    reason: no-endpoint
+    checked_at: '2026-12-22T03:15:48+00:00'

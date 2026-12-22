@@ -2252,10 +2252,6 @@ targets:
     resolved_url: https://blog.avas.space/caffeine-fatigue/
     endpoint: ''
     checked_at: '2026-12-20T14:16:24+00:00'
-  https://fed.brid.gy/:
-    resolved_url: https://fed.brid.gy/
-    endpoint: https://fed.brid.gy/webmention
-    checked_at: '2026-12-21T12:52:56+00:00'
   https://lightscameracrohns.com/2026/12/21/what-people-with-ibd-wont-tell-you-at-the-holiday-dinner-table/:
     resolved_url: https://lightscameracrohns.com/2026/12/21/what-people-with-ibd-wont-tell-you-at-the-holiday-dinner-table/
     endpoint: ''
@@ -2340,3 +2336,11 @@ targets:
     resolved_url: https://www.healthrising.org/blog/2026/12/21/mast-cell-autoimmunity-fibromyalgia/
     endpoint: ''
     checked_at: '2026-12-21T21:38:00+00:00'
+  https://fed.brid.gy/:
+    resolved_url: https://fed.brid.gy/
+    endpoint: https://fed.brid.gy/webmention
+    checked_at: '2026-12-22T03:15:48+00:00'
+  https://blog.avas.space/reply-notice-eachother/:
+    resolved_url: https://blog.avas.space/reply-notice-eachother/
+    endpoint: ''
+    checked_at: '2026-12-22T03:15:48+00:00'
