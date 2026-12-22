@@ -8514,7 +8514,45 @@ posts:
       updated_at: '2026-12-22T03:15:48+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2026-12-22T03:15:48+00:00'
+      verified_targets:
+      - ap
+      - bsky
+      verified_at: '2026-12-22T19:03:21+00:00'
+  johan-van-weyenbergh-on-the-progress-and-challenges-of-finding-long-covid-biomar-6839fea11e:
+    source_url: https://nuchronic.uk/item/johan-van-weyenbergh-on-the-progress-and-challenges-of-finding-long-covid-biomar-6839fea11e/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-12-22T19:03:18+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-12-22T19:03:18+00:00'
+      verified_targets:
+      - ap
+  katharine-reclaiming-the-voice-of-a-queen-history-misunderstood-a440d879a6:
+    source_url: https://nuchronic.uk/item/katharine-reclaiming-the-voice-of-a-queen-history-misunderstood-a440d879a6/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-12-22T19:03:18+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-12-22T19:03:18+00:00'
+      verified_targets:
+      - ap
+  mea-research-rosetta-stone-progress-update-fantastic-response-to-recruitment-but-461396faf3:
+    source_url: https://nuchronic.uk/item/mea-research-rosetta-stone-progress-update-fantastic-response-to-recruitment-but-461396faf3/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-12-22T19:03:20+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-12-22T19:03:20+00:00'
       verified_targets:
       - ap
