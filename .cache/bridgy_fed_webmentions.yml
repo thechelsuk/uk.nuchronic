@@ -8528,10 +8528,12 @@ posts:
       updated_at: '2026-12-22T19:03:18+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2026-12-22T19:03:18+00:00'
       verified_targets:
       - ap
+      - bsky
+      verified_at: '2026-12-24T00:08:23+00:00'
   katharine-reclaiming-the-voice-of-a-queen-history-misunderstood-a440d879a6:
     source_url: https://nuchronic.uk/item/katharine-reclaiming-the-voice-of-a-queen-history-misunderstood-a440d879a6/
     bridgy:
@@ -8540,10 +8542,12 @@ posts:
       updated_at: '2026-12-22T19:03:18+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2026-12-22T19:03:18+00:00'
       verified_targets:
       - ap
+      - bsky
+      verified_at: '2026-12-24T00:08:20+00:00'
   mea-research-rosetta-stone-progress-update-fantastic-response-to-recruitment-but-461396faf3:
     source_url: https://nuchronic.uk/item/mea-research-rosetta-stone-progress-update-fantastic-response-to-recruitment-but-461396faf3/
     bridgy:
@@ -8552,7 +8556,33 @@ posts:
       updated_at: '2026-12-22T19:03:20+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2026-12-22T19:03:20+00:00'
+      verified_targets:
+      - ap
+      - bsky
+      verified_at: '2026-12-24T00:08:19+00:00'
+  testing-pirelli-tlr-sl-r-30mm-tyres-rebuilding-fitness-after-a-break-ea654557fd:
+    source_url: https://nuchronic.uk/item/testing-pirelli-tlr-sl-r-30mm-tyres-rebuilding-fitness-after-a-break-ea654557fd/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-12-24T00:08:17+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-12-24T00:08:17+00:00'
+      verified_targets:
+      - ap
+  the-pacemaker-that-was-mistaken-for-a-trigger-point-3m-36d52a8f09:
+    source_url: https://nuchronic.uk/item/the-pacemaker-that-was-mistaken-for-a-trigger-point-3m-36d52a8f09/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-12-24T00:08:18+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-12-24T00:08:18+00:00'
       verified_targets:
       - ap
