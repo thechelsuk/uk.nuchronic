@@ -8570,10 +8570,12 @@ posts:
       updated_at: '2026-12-24T00:08:17+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2026-12-24T00:08:17+00:00'
       verified_targets:
       - ap
+      - bsky
+      verified_at: '2026-12-26T21:39:17+00:00'
   the-pacemaker-that-was-mistaken-for-a-trigger-point-3m-36d52a8f09:
     source_url: https://nuchronic.uk/item/the-pacemaker-that-was-mistaken-for-a-trigger-point-3m-36d52a8f09/
     bridgy:
@@ -8582,7 +8584,31 @@ posts:
       updated_at: '2026-12-24T00:08:18+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2026-12-24T00:08:18+00:00'
       verified_targets:
       - ap
+      - bsky
+      verified_at: '2026-12-26T21:39:16+00:00'
+  whoa-small-blood-vessels-are-normal-in-long-covid-but-oxygen-extraction-is-not-423f0d3d3a:
+    source_url: https://nuchronic.uk/item/whoa-small-blood-vessels-are-normal-in-long-covid-but-oxygen-extraction-is-not-423f0d3d3a/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-12-26T21:39:15+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-12-26T21:39:15+00:00'
+      verified_targets:
+      - ap
+  january-writing-prompts-for-people-with-chronic-illness-disability-2027-edition-46baadf7cc:
+    source_url: https://nuchronic.uk/item/january-writing-prompts-for-people-with-chronic-illness-disability-2027-edition-46baadf7cc/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      verified_targets:
+      - ap
+      - bsky
+      verified_at: '2026-12-26T21:39:16+00:00'
+      status: success
