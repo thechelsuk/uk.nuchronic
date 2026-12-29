@@ -8622,7 +8622,9 @@ posts:
       updated_at: '2026-12-28T18:52:26+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2026-12-28T18:52:26+00:00'
       verified_targets:
       - ap
+      - bsky
+      verified_at: '2026-12-29T14:42:00+00:00'
