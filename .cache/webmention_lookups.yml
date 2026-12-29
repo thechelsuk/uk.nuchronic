@@ -2296,10 +2296,6 @@ targets:
     resolved_url: https://meassociation.org.uk/2026/12/great-north-swim-june-11-13th-2027/
     endpoint: ''
     checked_at: '2026-12-26T21:39:23+00:00'
-  https://fed.brid.gy/:
-    resolved_url: https://fed.brid.gy/
-    endpoint: https://fed.brid.gy/webmention
-    checked_at: '2026-12-28T18:52:26+00:00'
   https://blog.avas.space/ai-use-call/:
     resolved_url: https://blog.avas.space/ai-use-call/
     endpoint: ''
@@ -2376,3 +2372,15 @@ targets:
     resolved_url: https://blog.avas.space/conjectures-chronic-illness/
     endpoint: ''
     checked_at: '2026-12-29T14:42:06+00:00'
+  https://fed.brid.gy/:
+    resolved_url: https://fed.brid.gy/
+    endpoint: https://fed.brid.gy/webmention
+    checked_at: '2026-12-29T18:42:22+00:00'
+  https://blog.avas.space/personal-web-simpsons/:
+    resolved_url: https://blog.avas.space/personal-web-simpsons/
+    endpoint: ''
+    checked_at: '2026-12-29T18:42:22+00:00'
+  https://thesicktimes.org/2026/12/29/what-the-sick-times-loved-in-2026/:
+    resolved_url: https://thesicktimes.org/2026/12/29/what-the-sick-times-loved-in-2026/
+    endpoint: ''
+    checked_at: '2026-12-29T18:42:23+00:00'

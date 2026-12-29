@@ -2004,3 +2004,11 @@ targets:
     resolved_url: https://blog.avas.space/conjectures-chronic-illness/
     reason: no-endpoint
     checked_at: '2026-12-29T14:42:06+00:00'
+  https://blog.avas.space/personal-web-simpsons/:
+    resolved_url: https://blog.avas.space/personal-web-simpsons/
+    reason: no-endpoint
+    checked_at: '2026-12-29T18:42:22+00:00'
+  https://thesicktimes.org/2026/12/29/what-the-sick-times-loved-in-2026/:
+    resolved_url: https://thesicktimes.org/2026/12/29/what-the-sick-times-loved-in-2026/
+    reason: no-endpoint
+    checked_at: '2026-12-29T18:42:23+00:00'

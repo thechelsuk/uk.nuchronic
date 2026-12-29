@@ -8628,3 +8628,27 @@ posts:
       - ap
       - bsky
       verified_at: '2026-12-29T14:42:00+00:00'
+  personal-websites-really-haven-t-changed-much-90486465da:
+    source_url: https://nuchronic.uk/item/personal-websites-really-haven-t-changed-much-90486465da/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-12-29T18:42:22+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-12-29T18:42:22+00:00'
+      verified_targets:
+      - ap
+  what-the-sick-times-loved-in-2026-9c84d505a3:
+    source_url: https://nuchronic.uk/item/what-the-sick-times-loved-in-2026-9c84d505a3/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-12-29T18:42:23+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-12-29T18:42:23+00:00'
+      verified_targets:
+      - ap
