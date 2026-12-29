@@ -784,6 +784,18 @@ pre code {
   margin: 8px 0 28px;
 }
 
+.app-listing {
+  margin: 0 0 28px;
+}
+
+.app-listing a {
+  display: inline-block;
+}
+
+.app-listing img {
+  display: block;
+}
+
 /* Responsive */
 @media (max-width: 720px) {
   .page-shell {
