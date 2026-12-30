@@ -8636,10 +8636,12 @@ posts:
       updated_at: '2026-12-29T18:42:22+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2026-12-29T18:42:22+00:00'
       verified_targets:
       - ap
+      - bsky
+      verified_at: '2026-12-30T15:58:05+00:00'
   what-the-sick-times-loved-in-2026-9c84d505a3:
     source_url: https://nuchronic.uk/item/what-the-sick-times-loved-in-2026-9c84d505a3/
     bridgy:
@@ -8648,7 +8650,33 @@ posts:
       updated_at: '2026-12-29T18:42:23+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2026-12-29T18:42:23+00:00'
+      verified_targets:
+      - ap
+      - bsky
+      verified_at: '2026-12-30T15:58:04+00:00'
+  myalgic-encephalomyelitis-research-ee3da7fb7a:
+    source_url: https://nuchronic.uk/item/myalgic-encephalomyelitis-research-ee3da7fb7a/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-12-30T15:58:02+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-12-30T15:58:02+00:00'
+      verified_targets:
+      - ap
+  flaxseed-smoothie-ced33d72d4:
+    source_url: https://nuchronic.uk/item/flaxseed-smoothie-ced33d72d4/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-12-30T15:58:03+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-12-30T15:58:03+00:00'
       verified_targets:
       - ap
