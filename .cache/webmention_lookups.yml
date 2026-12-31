@@ -2312,70 +2312,6 @@ targets:
     resolved_url: https://blog.avas.space/conjectures-chronic-illness/
     endpoint: ''
     checked_at: '2026-12-29T14:42:06+00:00'
-  https://fed.brid.gy/:
-    resolved_url: https://fed.brid.gy/
-    endpoint: https://fed.brid.gy/webmention
-    checked_at: '2026-12-30T15:58:02+00:00'
-  https://www.throughthefibrofog.com/flaxseed-smoothie/:
-    resolved_url: https://www.throughthefibrofog.com/flaxseed-smoothie/
-    endpoint: ''
-    checked_at: '2026-12-30T15:58:04+00:00'
-  https://thesicktimes.org/2026/12/29/what-the-sick-times-loved-in-2026/:
-    resolved_url: https://thesicktimes.org/2026/12/29/what-the-sick-times-loved-in-2026/
-    endpoint: ''
-    checked_at: '2026-12-30T15:58:05+00:00'
-  https://blog.avas.space/personal-web-simpsons/:
-    resolved_url: https://blog.avas.space/personal-web-simpsons/
-    endpoint: ''
-    checked_at: '2026-12-30T15:58:05+00:00'
-  https://blog.avas.space/ai-use-call/:
-    resolved_url: https://blog.avas.space/ai-use-call/
-    endpoint: ''
-    checked_at: '2026-12-30T15:58:06+00:00'
-  https://www.healthrising.org/blog/2026/12/26/small-blood-vessels-long-covid/:
-    resolved_url: https://www.healthrising.org/blog/2026/12/26/small-blood-vessels-long-covid/
-    endpoint: ''
-    checked_at: '2026-12-30T15:58:06+00:00'
-  https://www.painscience.com/blog/pacemaker-that-was-mistaken-for-a-trigger-point.html:
-    resolved_url: https://www.painscience.com/blog/pacemaker-that-was-mistaken-for-a-trigger-point.html
-    endpoint: ''
-    checked_at: '2026-12-30T15:58:06+00:00'
-  https://www.youtube.com/watch?v=-WtlPhmRF-E:
-    resolved_url: https://www.youtube.com/watch?v=-WtlPhmRF-E
-    endpoint: ''
-    checked_at: '2026-12-30T15:58:06+00:00'
-  ? https://meassociation.org.uk/2026/12/mea-research-rosetta-stone-progress-update-fantastic-response-to-recruitment-but-healthy-control-volunteers-still-needed/
-  : resolved_url: https://meassociation.org.uk/2026/12/mea-research-rosetta-stone-progress-update-fantastic-response-to-recruitment-but-healthy-control-volunteers-still-needed/
-    endpoint: ''
-    checked_at: '2026-12-30T15:58:07+00:00'
-  https://alishawhittam.com/katharine-of-aragon-reclaiming-her-voice/:
-    resolved_url: https://alishawhittam.com/katharine-of-aragon-reclaiming-her-voice/
-    endpoint: ''
-    checked_at: '2026-12-30T15:58:08+00:00'
-  https://thesicktimes.org/2026/12/22/johan-van-weyenbergh-on-the-progress-and-challenges-of-finding-long-covid-biomarkers/:
-    resolved_url: https://thesicktimes.org/2026/12/22/johan-van-weyenbergh-on-the-progress-and-challenges-of-finding-long-covid-biomarkers/
-    endpoint: ''
-    checked_at: '2026-12-30T15:58:08+00:00'
-  https://lightscameracrohns.com/2026/12/21/what-people-with-ibd-wont-tell-you-at-the-holiday-dinner-table/:
-    resolved_url: https://lightscameracrohns.com/2026/12/21/what-people-with-ibd-wont-tell-you-at-the-holiday-dinner-table/
-    endpoint: ''
-    checked_at: '2026-12-30T15:58:08+00:00'
-  https://blog.avas.space/reply-notice-eachother/:
-    resolved_url: https://blog.avas.space/reply-notice-eachother/
-    endpoint: ''
-    checked_at: '2026-12-30T15:58:08+00:00'
-  https://www.healthrising.org/blog/2026/12/21/mast-cell-autoimmunity-fibromyalgia/:
-    resolved_url: https://www.healthrising.org/blog/2026/12/21/mast-cell-autoimmunity-fibromyalgia/
-    endpoint: ''
-    checked_at: '2026-12-30T15:58:08+00:00'
-  https://www.youtube.com/watch?v=ePcwZuGFCdY:
-    resolved_url: https://www.youtube.com/watch?v=ePcwZuGFCdY
-    endpoint: ''
-    checked_at: '2026-12-30T15:58:08+00:00'
-  https://blog.avas.space/human-rights-privacy/:
-    resolved_url: https://blog.avas.space/human-rights-privacy/
-    endpoint: ''
-    checked_at: '2026-12-30T15:58:09+00:00'
   https://virology.ws/2026/12/18/trial-by-error-olympian-beth-dobbins-campaign-gains-momentum/:
     resolved_url: https://virology.ws/2026/12/18/trial-by-error-olympian-beth-dobbins-campaign-gains-momentum/
     endpoint: ''
@@ -2388,3 +2324,79 @@ targets:
     resolved_url: https://trialbyerror.org/2026/12/18/olympian-beth-dobbins-campaign-gains-momentum/
     endpoint: ''
     checked_at: '2026-12-30T15:58:10+00:00'
+  https://fed.brid.gy/:
+    resolved_url: https://fed.brid.gy/
+    endpoint: https://fed.brid.gy/webmention
+    checked_at: '2026-12-31T10:32:37+00:00'
+  https://blog.avas.space/rosebudthorn-dec26/:
+    resolved_url: https://blog.avas.space/rosebudthorn-dec26/
+    endpoint: ''
+    checked_at: '2026-12-31T10:32:38+00:00'
+  https://blog.avas.space/fridgle-2/:
+    resolved_url: https://blog.avas.space/fridgle-2/
+    endpoint: ''
+    checked_at: '2026-12-31T10:32:38+00:00'
+  https://www.throughthefibrofog.com/flaxseed-smoothie/:
+    resolved_url: https://www.throughthefibrofog.com/flaxseed-smoothie/
+    endpoint: ''
+    checked_at: '2026-12-31T10:32:38+00:00'
+  https://thechels.uk/financial-independence-in-the-age-of-ai:
+    resolved_url: https://thechels.uk/financial-independence-in-the-age-of-ai
+    endpoint: https://webmention.io/thechels.uk/webmention
+    checked_at: '2026-12-31T10:32:39+00:00'
+  https://thesicktimes.org/2026/12/29/what-the-sick-times-loved-in-2026/:
+    resolved_url: https://thesicktimes.org/2026/12/29/what-the-sick-times-loved-in-2026/
+    endpoint: ''
+    checked_at: '2026-12-31T10:32:40+00:00'
+  https://blog.avas.space/personal-web-simpsons/:
+    resolved_url: https://blog.avas.space/personal-web-simpsons/
+    endpoint: ''
+    checked_at: '2026-12-31T10:32:41+00:00'
+  https://blog.avas.space/ai-use-call/:
+    resolved_url: https://blog.avas.space/ai-use-call/
+    endpoint: ''
+    checked_at: '2026-12-31T10:32:41+00:00'
+  https://www.healthrising.org/blog/2026/12/26/small-blood-vessels-long-covid/:
+    resolved_url: https://www.healthrising.org/blog/2026/12/26/small-blood-vessels-long-covid/
+    endpoint: ''
+    checked_at: '2026-12-31T10:32:41+00:00'
+  https://www.painscience.com/blog/pacemaker-that-was-mistaken-for-a-trigger-point.html:
+    resolved_url: https://www.painscience.com/blog/pacemaker-that-was-mistaken-for-a-trigger-point.html
+    endpoint: ''
+    checked_at: '2026-12-31T10:32:41+00:00'
+  https://www.youtube.com/watch?v=-WtlPhmRF-E:
+    resolved_url: https://www.youtube.com/watch?v=-WtlPhmRF-E
+    endpoint: ''
+    checked_at: '2026-12-31T10:32:41+00:00'
+  ? https://meassociation.org.uk/2026/12/mea-research-rosetta-stone-progress-update-fantastic-response-to-recruitment-but-healthy-control-volunteers-still-needed/
+  : resolved_url: https://meassociation.org.uk/2026/12/mea-research-rosetta-stone-progress-update-fantastic-response-to-recruitment-but-healthy-control-volunteers-still-needed/
+    endpoint: ''
+    checked_at: '2026-12-31T10:32:42+00:00'
+  https://alishawhittam.com/katharine-of-aragon-reclaiming-her-voice/:
+    resolved_url: https://alishawhittam.com/katharine-of-aragon-reclaiming-her-voice/
+    endpoint: ''
+    checked_at: '2026-12-31T10:32:44+00:00'
+  https://thesicktimes.org/2026/12/22/johan-van-weyenbergh-on-the-progress-and-challenges-of-finding-long-covid-biomarkers/:
+    resolved_url: https://thesicktimes.org/2026/12/22/johan-van-weyenbergh-on-the-progress-and-challenges-of-finding-long-covid-biomarkers/
+    endpoint: ''
+    checked_at: '2026-12-31T10:32:44+00:00'
+  https://lightscameracrohns.com/2026/12/21/what-people-with-ibd-wont-tell-you-at-the-holiday-dinner-table/:
+    resolved_url: https://lightscameracrohns.com/2026/12/21/what-people-with-ibd-wont-tell-you-at-the-holiday-dinner-table/
+    endpoint: ''
+    checked_at: '2026-12-31T10:32:44+00:00'
+  https://blog.avas.space/reply-notice-eachother/:
+    resolved_url: https://blog.avas.space/reply-notice-eachother/
+    endpoint: ''
+    checked_at: '2026-12-31T10:32:45+00:00'
+  https://www.healthrising.org/blog/2026/12/21/mast-cell-autoimmunity-fibromyalgia/:
+    resolved_url: https://www.healthrising.org/blog/2026/12/21/mast-cell-autoimmunity-fibromyalgia/
+    endpoint: ''
+    checked_at: '2026-12-31T10:32:45+00:00'
+  https://www.youtube.com/watch?v=ePcwZuGFCdY:
+    resolved_url: https://www.youtube.com/watch?v=ePcwZuGFCdY
+    endpoint: ''
+    checked_at: '2026-12-31T10:32:45+00:00'
+  https://blog.avas.space/human-rights-privacy/:
+    resolved_url: https://blog.avas.space/human-rights-privacy/
+    endpoint: ''
+    checked_at: '2026-12-31T10:32:45+00:00'

@@ -8664,10 +8664,12 @@ posts:
       updated_at: '2026-12-30T15:58:02+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2026-12-30T15:58:02+00:00'
       verified_targets:
       - ap
+      - bsky
+      verified_at: '2026-12-31T10:32:41+00:00'
   flaxseed-smoothie-ced33d72d4:
     source_url: https://nuchronic.uk/item/flaxseed-smoothie-ced33d72d4/
     bridgy:
@@ -8676,7 +8678,41 @@ posts:
       updated_at: '2026-12-30T15:58:03+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2026-12-30T15:58:03+00:00'
       verified_targets:
       - ap
+      - bsky
+      verified_at: '2026-12-31T10:32:38+00:00'
+  rose-bud-thorn-december-2026-wrapped-9b609a37d3:
+    source_url: https://nuchronic.uk/item/rose-bud-thorn-december-2026-wrapped-9b609a37d3/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2026-12-31T10:32:37+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2026-12-31T10:32:38+00:00'
+      verified_targets:
+      - ap
+  poetry-new-fridge-poetry-f0f2e03e6b:
+    source_url: https://nuchronic.uk/item/poetry-new-fridge-poetry-f0f2e03e6b/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      verified_targets:
+      - ap
+      - bsky
+      verified_at: '2026-12-31T10:32:38+00:00'
+      status: success
+  financial-independence-in-the-age-of-ai-ce0a1cbde6:
+    source_url: https://nuchronic.uk/item/financial-independence-in-the-age-of-ai-ce0a1cbde6/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      verified_targets:
+      - ap
+      - bsky
+      verified_at: '2026-12-31T10:32:39+00:00'
+      status: success
