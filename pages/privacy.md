@@ -26,6 +26,8 @@ The [Nuchronic app]({{ '/app' | relative_url }}) for iPhone and iPad keeps every
 
 Nuchronic Plus is a one-off purchase handled entirely by Apple through the App Store. We don't see your payment details.
 
+The app's full privacy policy is at [privacy.thechels.uk](https://privacy.thechels.uk/).
+
 ### Leaving the site
 
 When you follow any outbound link, that site's own privacy practices apply once you leave Nuchronic. We're not responsible for how other sites handle your data.
