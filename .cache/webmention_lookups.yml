@@ -2348,75 +2348,75 @@ targets:
     resolved_url: https://blog.avas.space/human-rights-privacy/
     endpoint: ''
     checked_at: '2026-12-31T10:32:45+00:00'
-  https://fed.brid.gy/:
-    resolved_url: https://fed.brid.gy/
-    endpoint: https://fed.brid.gy/webmention
-    checked_at: '2027-01-01T00:13:30+00:00'
-  https://mhmiller.bearblog.dev/bingo-2026/:
-    resolved_url: https://mhmiller.bearblog.dev/bingo-2026/
-    endpoint: ''
-    checked_at: '2027-01-01T00:13:31+00:00'
-  https://trialbyerror.org/2026/12/31/my-last-post-of-2026/:
-    resolved_url: https://trialbyerror.org/2026/12/31/my-last-post-of-2026/
-    endpoint: ''
-    checked_at: '2027-01-01T00:13:32+00:00'
-  https://blog.avas.space/reassessing-ai-2/:
-    resolved_url: https://blog.avas.space/reassessing-ai-2/
-    endpoint: ''
-    checked_at: '2027-01-01T00:13:33+00:00'
-  https://www.healthrising.org/blog/2026/12/31/epstein-barr-virus-me-cfs-long-covid/:
-    resolved_url: https://www.healthrising.org/blog/2026/12/31/epstein-barr-virus-me-cfs-long-covid/
-    endpoint: ''
-    checked_at: '2027-01-01T00:13:33+00:00'
-  https://virology.ws/2026/12/31/trial-by-error-my-last-post-of-2026/:
-    resolved_url: https://virology.ws/2026/12/31/trial-by-error-my-last-post-of-2026/
-    endpoint: ''
-    checked_at: '2027-01-01T00:13:34+00:00'
-  https://blog.avas.space/rosebudthorn-dec26/:
-    resolved_url: https://blog.avas.space/rosebudthorn-dec26/
-    endpoint: ''
-    checked_at: '2027-01-01T00:13:35+00:00'
-  https://blog.avas.space/fridgle-2/:
-    resolved_url: https://blog.avas.space/fridgle-2/
-    endpoint: ''
-    checked_at: '2027-01-01T00:13:35+00:00'
-  https://www.throughthefibrofog.com/flaxseed-smoothie/:
-    resolved_url: https://www.throughthefibrofog.com/flaxseed-smoothie/
-    endpoint: ''
-    checked_at: '2027-01-01T00:13:35+00:00'
-  https://thesicktimes.org/2026/12/29/what-the-sick-times-loved-in-2026/:
-    resolved_url: https://thesicktimes.org/2026/12/29/what-the-sick-times-loved-in-2026/
-    endpoint: ''
-    checked_at: '2027-01-01T00:13:35+00:00'
-  https://blog.avas.space/personal-web-simpsons/:
-    resolved_url: https://blog.avas.space/personal-web-simpsons/
-    endpoint: ''
-    checked_at: '2027-01-01T00:13:36+00:00'
-  https://blog.avas.space/ai-use-call/:
-    resolved_url: https://blog.avas.space/ai-use-call/
-    endpoint: ''
-    checked_at: '2027-01-01T00:13:36+00:00'
-  https://www.healthrising.org/blog/2026/12/26/small-blood-vessels-long-covid/:
-    resolved_url: https://www.healthrising.org/blog/2026/12/26/small-blood-vessels-long-covid/
-    endpoint: ''
-    checked_at: '2027-01-01T00:13:36+00:00'
-  https://www.painscience.com/blog/pacemaker-that-was-mistaken-for-a-trigger-point.html:
-    resolved_url: https://www.painscience.com/blog/pacemaker-that-was-mistaken-for-a-trigger-point.html
-    endpoint: ''
-    checked_at: '2027-01-01T00:13:36+00:00'
-  https://www.youtube.com/watch?v=-WtlPhmRF-E:
-    resolved_url: https://www.youtube.com/watch?v=-WtlPhmRF-E
-    endpoint: ''
-    checked_at: '2027-01-01T00:13:36+00:00'
-  ? https://meassociation.org.uk/2026/12/mea-research-rosetta-stone-progress-update-fantastic-response-to-recruitment-but-healthy-control-volunteers-still-needed/
-  : resolved_url: https://meassociation.org.uk/2026/12/mea-research-rosetta-stone-progress-update-fantastic-response-to-recruitment-but-healthy-control-volunteers-still-needed/
-    endpoint: ''
-    checked_at: '2027-01-01T00:13:37+00:00'
-  https://alishawhittam.com/katharine-of-aragon-reclaiming-her-voice/:
-    resolved_url: https://alishawhittam.com/katharine-of-aragon-reclaiming-her-voice/
-    endpoint: ''
-    checked_at: '2027-01-01T00:13:38+00:00'
   https://thesicktimes.org/2026/12/22/johan-van-weyenbergh-on-the-progress-and-challenges-of-finding-long-covid-biomarkers/:
     resolved_url: https://thesicktimes.org/2026/12/22/johan-van-weyenbergh-on-the-progress-and-challenges-of-finding-long-covid-biomarkers/
     endpoint: ''
     checked_at: '2027-01-01T00:13:38+00:00'
+  https://fed.brid.gy/:
+    resolved_url: https://fed.brid.gy/
+    endpoint: https://fed.brid.gy/webmention
+    checked_at: '2027-01-01T12:59:16+00:00'
+  https://virology.ws/2026/12/31/trial-by-error-my-last-post-of-2026/:
+    resolved_url: https://virology.ws/2026/12/31/trial-by-error-my-last-post-of-2026/
+    endpoint: ''
+    checked_at: '2027-01-01T12:59:17+00:00'
+  https://www.healthrising.org/blog/2026/12/31/epstein-barr-virus-me-cfs-long-covid/:
+    resolved_url: https://www.healthrising.org/blog/2026/12/31/epstein-barr-virus-me-cfs-long-covid/
+    endpoint: ''
+    checked_at: '2027-01-01T12:59:17+00:00'
+  https://blog.avas.space/rosebudthorn-dec26/:
+    resolved_url: https://blog.avas.space/rosebudthorn-dec26/
+    endpoint: ''
+    checked_at: '2027-01-01T12:59:17+00:00'
+  https://blog.avas.space/reassessing-ai-2/:
+    resolved_url: https://blog.avas.space/reassessing-ai-2/
+    endpoint: ''
+    checked_at: '2027-01-01T12:59:17+00:00'
+  https://trialbyerror.org/2026/12/31/my-last-post-of-2026/:
+    resolved_url: https://trialbyerror.org/2026/12/31/my-last-post-of-2026/
+    endpoint: ''
+    checked_at: '2027-01-01T12:59:17+00:00'
+  https://mhmiller.bearblog.dev/bingo-2026/:
+    resolved_url: https://mhmiller.bearblog.dev/bingo-2026/
+    endpoint: ''
+    checked_at: '2027-01-01T12:59:18+00:00'
+  https://blog.avas.space/fridgle-2/:
+    resolved_url: https://blog.avas.space/fridgle-2/
+    endpoint: ''
+    checked_at: '2027-01-01T12:59:18+00:00'
+  https://www.throughthefibrofog.com/flaxseed-smoothie/:
+    resolved_url: https://www.throughthefibrofog.com/flaxseed-smoothie/
+    endpoint: ''
+    checked_at: '2027-01-01T12:59:18+00:00'
+  https://thesicktimes.org/2026/12/29/what-the-sick-times-loved-in-2026/:
+    resolved_url: https://thesicktimes.org/2026/12/29/what-the-sick-times-loved-in-2026/
+    endpoint: ''
+    checked_at: '2027-01-01T12:59:18+00:00'
+  https://blog.avas.space/personal-web-simpsons/:
+    resolved_url: https://blog.avas.space/personal-web-simpsons/
+    endpoint: ''
+    checked_at: '2027-01-01T12:59:18+00:00'
+  https://blog.avas.space/ai-use-call/:
+    resolved_url: https://blog.avas.space/ai-use-call/
+    endpoint: ''
+    checked_at: '2027-01-01T12:59:18+00:00'
+  https://www.healthrising.org/blog/2026/12/26/small-blood-vessels-long-covid/:
+    resolved_url: https://www.healthrising.org/blog/2026/12/26/small-blood-vessels-long-covid/
+    endpoint: ''
+    checked_at: '2027-01-01T12:59:18+00:00'
+  https://www.painscience.com/blog/pacemaker-that-was-mistaken-for-a-trigger-point.html:
+    resolved_url: https://www.painscience.com/blog/pacemaker-that-was-mistaken-for-a-trigger-point.html
+    endpoint: ''
+    checked_at: '2027-01-01T12:59:18+00:00'
+  https://www.youtube.com/watch?v=-WtlPhmRF-E:
+    resolved_url: https://www.youtube.com/watch?v=-WtlPhmRF-E
+    endpoint: ''
+    checked_at: '2027-01-01T12:59:19+00:00'
+  ? https://meassociation.org.uk/2026/12/mea-research-rosetta-stone-progress-update-fantastic-response-to-recruitment-but-healthy-control-volunteers-still-needed/
+  : resolved_url: https://meassociation.org.uk/2026/12/mea-research-rosetta-stone-progress-update-fantastic-response-to-recruitment-but-healthy-control-volunteers-still-needed/
+    endpoint: ''
+    checked_at: '2027-01-01T12:59:20+00:00'
+  https://alishawhittam.com/katharine-of-aragon-reclaiming-her-voice/:
+    resolved_url: https://alishawhittam.com/katharine-of-aragon-reclaiming-her-voice/
+    endpoint: ''
+    checked_at: '2027-01-01T12:59:22+00:00'

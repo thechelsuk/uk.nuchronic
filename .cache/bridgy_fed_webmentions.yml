@@ -8726,10 +8726,12 @@ posts:
       updated_at: '2027-01-01T00:13:30+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2027-01-01T00:13:30+00:00'
       verified_targets:
       - ap
+      - bsky
+      verified_at: '2027-01-01T12:59:17+00:00'
   my-last-post-of-2026-ea17e8e193:
     source_url: https://nuchronic.uk/item/my-last-post-of-2026-ea17e8e193/
     bridgy:
@@ -8738,10 +8740,12 @@ posts:
       updated_at: '2027-01-01T00:13:31+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2027-01-01T00:13:31+00:00'
       verified_targets:
       - ap
+      - bsky
+      verified_at: '2027-01-01T12:59:17+00:00'
   reassessing-ai-ii-725d69be08:
     source_url: https://nuchronic.uk/item/reassessing-ai-ii-725d69be08/
     bridgy:
@@ -8750,10 +8754,12 @@ posts:
       updated_at: '2027-01-01T00:13:32+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2027-01-01T00:13:32+00:00'
       verified_targets:
       - ap
+      - bsky
+      verified_at: '2027-01-01T12:59:17+00:00'
   the-epstein-barr-virus-me-cfs-and-long-covid-is-solving-the-ebv-mystery-finally-98c6507668:
     source_url: https://nuchronic.uk/item/the-epstein-barr-virus-me-cfs-and-long-covid-is-solving-the-ebv-mystery-finally-98c6507668/
     bridgy:
@@ -8762,10 +8768,12 @@ posts:
       updated_at: '2027-01-01T00:13:33+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2027-01-01T00:13:33+00:00'
       verified_targets:
       - ap
+      - bsky
+      verified_at: '2027-01-01T12:59:17+00:00'
   trial-by-error-my-last-post-of-2026-ea17e8e193:
     source_url: https://nuchronic.uk/item/trial-by-error-my-last-post-of-2026-ea17e8e193/
     bridgy:
@@ -8774,7 +8782,21 @@ posts:
       updated_at: '2027-01-01T00:13:34+00:00'
       endpoint: https://fed.brid.gy/webmention
       response_status: 202
-      status: accepted
+      status: success
       accepted_at: '2027-01-01T00:13:34+00:00'
+      verified_targets:
+      - ap
+      - bsky
+      verified_at: '2027-01-01T12:59:16+00:00'
+  lead-safe-mama-are-her-mercury-warnings-justified-6bcb9940d3:
+    source_url: https://nuchronic.uk/item/lead-safe-mama-are-her-mercury-warnings-justified-6bcb9940d3/
+    bridgy:
+      target_url: https://fed.brid.gy/
+      resolved_url: https://fed.brid.gy/
+      updated_at: '2027-01-01T12:59:16+00:00'
+      endpoint: https://fed.brid.gy/webmention
+      response_status: 202
+      status: accepted
+      accepted_at: '2027-01-01T12:59:16+00:00'
       verified_targets:
       - ap
